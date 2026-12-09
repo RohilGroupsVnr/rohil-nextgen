@@ -6,14 +6,19 @@
         }
 
         :root {
-            --primary-red: #d40404;
-            --dark-red: #a80303;
-            --light-red: #ffeded;
-            --white: #ffffff;
+            --primary-red: #D01031;
+            --dark-red: #A50D28;
+            --light-red: #FCECEF;
+            --white: #FFFFFF;
             --light-gray: #f5f5f5;
-            --dark-gray: #333333;
+            --light-grey: #f5f5f5;
+            --dark-gray: #222222;
+            --dark-grey: #222222;
+            --text-black: #222222;
             --medium-gray: #666666;
+            --text-grey: #666666;
             --shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            --card-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
             --transition: all 0.3s ease;
         }
 
@@ -103,12 +108,14 @@
         .logo img {
             height: 100px;
             width: 120px;
+            object-fit: contain;
         }
 
         .nav-menu {
             display: flex;
             list-style: none;
             gap: 30px;
+            align-items: center;
         }
 
         .nav-item {
@@ -126,6 +133,7 @@
             align-items: center;
             gap: 5px;
             position: relative;
+            white-space: nowrap;
         }
 
         .nav-link:hover {
@@ -437,7 +445,7 @@
 
         .section-title h1 {
             font-size: 2.0rem;
-            --primary-red: #e70f0f;
+            --primary-red: #D01031;
             margin-bottom: 5px;
         }
 
@@ -542,7 +550,7 @@
         .feature-icon-container {
             width: 100px;
             height: 100px;
-            background: linear-gradient(135deg, var(--primary-red) 0%, #c1121f 100%);
+            background: linear-gradient(135deg, var(--primary-red) 0%, var(--dark-red) 100%);
             border-radius: 50%;
             display: flex;
             align-items: center;
@@ -550,7 +558,7 @@
             position: absolute;
             top: -50px;
             /* Half outside, half inside */
-            box-shadow: 0 10px 20px rgba(230, 57, 70, 0.3);
+            box-shadow: 0 10px 20px rgba(208, 16, 49, 0.3);
             border: 4px solid var(--white);
             z-index: 10;
         }
@@ -617,13 +625,13 @@
             align-items: center;
             color: var(--white);
             font-size: 4.5rem;
-            box-shadow: 0 10px 20px rgba(212, 4, 4, 0.3);
+            box-shadow: 0 10px 20px rgba(208, 16, 49, 0.3);
             transition: transform 0.3s ease, box-shadow 0.3s ease;
         }
 
         .icon:hover {
             transform: scale(1.05);
-            box-shadow: 0 15px 30px rgba(212, 4, 4, 0.4);
+            box-shadow: 0 15px 30px rgba(208, 16, 49, 0.4);
         }
 
         .content {
@@ -674,6 +682,7 @@
             overflow: hidden;
             position: relative;
             margin-bottom: 50px;
+            background: var(--white);
         }
 
         .section-title {
@@ -681,7 +690,7 @@
             font-weight: bold;
             margin-bottom: 20px;
             text-align: center;
-            color: #333;
+            color: var(--text-black);
         }
 
         .logo-slider {
@@ -689,21 +698,38 @@
             overflow: hidden;
             white-space: nowrap;
             position: relative;
+            padding: 10px 0;
         }
 
         .logos {
             display: flex;
+            flex: 0 0 auto;
             align-items: center;
-            justify-content: center;
-            min-width: 200%;
-            animation: scroll-left 25s linear infinite;
+            width: max-content;
+            will-change: transform;
+            transform: translate3d(0, 0, 0);
+            backface-visibility: hidden;
+        }
+
+        .logos-group {
+            display: flex;
+            flex: 0 0 auto;
+            align-items: center;
+            gap: 36px;
+            padding-right: 36px;
         }
 
         .logos img {
-            width: 100px;
-            margin: 0 15px;
+            flex: 0 0 auto;
+            display: block;
+            width: auto;
+            height: auto;
+            max-width: 120px;
+            max-height: 55px;
+            object-fit: contain;
+            object-position: center;
             filter: grayscale(50%);
-            transition: 0.3s;
+            transition: filter 0.3s ease, transform 0.3s ease;
         }
 
         .logos img:hover {
@@ -711,37 +737,66 @@
             transform: scale(1.1);
         }
 
+        .logo-slider:hover .logos.is-ready {
+            animation-play-state: paused;
+        }
+
         @keyframes scroll-left {
             from {
-                transform: translateX(0);
+                transform: translate3d(0, 0, 0);
             }
 
             to {
-                transform: translateX(-50%);
+                transform: translate3d(var(--marquee-shift, -50%), 0, 0);
             }
         }
 
         @keyframes scroll-right {
             from {
-                transform: translateX(-50%);
+                transform: translate3d(var(--marquee-shift, -50%), 0, 0);
             }
 
             to {
-                transform: translateX(0);
+                transform: translate3d(0, 0, 0);
             }
         }
 
-
         .row-1 .logos {
-            animation: scroll-left 30s linear infinite;
+            animation: scroll-left 30s linear infinite paused;
         }
 
         .row-2 .logos {
-            animation: scroll-right 40s linear infinite;
+            animation: scroll-right 34s linear infinite paused;
         }
 
         .row-3 .logos {
-            animation: scroll-left 30s linear infinite;
+            animation: scroll-left 32s linear infinite paused;
+        }
+
+        .row-4 .logos {
+            animation: scroll-right 36s linear infinite paused;
+        }
+
+        .row-1 .logos.is-ready,
+        .row-2 .logos.is-ready,
+        .row-3 .logos.is-ready,
+        .row-4 .logos.is-ready {
+            animation-play-state: running;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .logos {
+                animation: none !important;
+                transform: none !important;
+            }
+
+            .logos-group[aria-hidden="true"] {
+                display: none;
+            }
+
+            .logo-slider {
+                overflow-x: auto;
+            }
         }
 
         /*Classic Courses*/
@@ -1119,6 +1174,7 @@
                 justify-content: space-between;
                 border-bottom: 1px solid #eee;
                 font-size: 16px;
+                white-space: normal;
             }
 
             .dropdown {
@@ -1155,7 +1211,36 @@
             }
         }
 
+        /* Laptop & Tablet Navbar Responsive */
+        @media (max-width: 1180px) {
+            .nav-menu {
+                gap: 18px;
+            }
+
+            .nav-link {
+                font-size: 15px;
+            }
+        }
+
         @media (max-width: 992px) {
+            .nav-container {
+                padding: 0 16px;
+            }
+
+            .logo img {
+                width: 95px;
+                height: auto;
+                max-height: 75px;
+            }
+
+            .nav-menu {
+                gap: 12px;
+            }
+
+            .nav-link {
+                font-size: 13.5px;
+            }
+
             .carousel-content h2 {
                 font-size: 2.5rem;
             }
@@ -1165,6 +1250,16 @@
 
             .carousel {
                 height: 400px;
+            }
+
+            .logos-group {
+                gap: 24px;
+                padding-right: 24px;
+            }
+
+            .logos img {
+                max-width: 95px;
+                max-height: 45px;
             }
 
             .top-bar-container {

@@ -8,3 +8,10 @@ final_fixes.py
 sitemap_old.xml
 
 add_content.py
+
+.env
+*.env
+.env.*
+pexels_sync_progress.json
+courses-data.backup.js
+

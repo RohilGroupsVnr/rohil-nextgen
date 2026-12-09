@@ -3,24 +3,19 @@
 
 <head>
 
-<link
-  rel="preload"
-  as="image"
-  href="./carosuel/carosuel.webp"
-  fetchpriority="high"
-/>
-  <!-- Google tag (Google Analytics) -->
-  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KJV3FQS2"></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <link rel="preload" as="image" imagesrcset="./carosuel/carosuel-960.avif 960w, ./carosuel/carosuel.avif 1600w" imagesizes="100vw" type="image/avif" fetchpriority="high" />
+  <!-- Google Tag Manager (queued dataLayer preserved; script deferred until after load/idle) -->
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag() {
       dataLayer.push(arguments);
     }
     gtag("js", new Date());
+    window.dataLayer.push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
   </script>
-
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
   <!-- Title (Optimized - Primary Keyword | Brand) -->
   <title>Software Training Institute in Virudhunagar | Rohil NextGen</title>
@@ -29,8 +24,7 @@
   <meta name="google-site-verification" content="VNCZlcrfCAR-5obpOOmSFkrH7dikdCeWj-jtA39l778" />
 
   <!-- SEO Meta -->
-  <meta name="description"
-    content="Best software training institute in Virudhunagar. Learn Python, Java & Data Science with real-time projects and placement support." />
+  <meta name="description" content="Best software training institute in Virudhunagar. Learn Python, Java &amp; Data Science with real-time projects and placement support." />
 
   <!-- Keywords (Optional) -->
   <meta name="keywords"
@@ -47,16 +41,16 @@
 
   <!-- Open Graph -->
   <meta property="og:title" content="Software Training Institute in Virudhunagar | Rohil NextGen" />
-  <meta property="og:description" content="Learn Python, Java & Data Science with placement support in Virudhunagar." />
+  <meta property="og:description" content="Best software training institute in Virudhunagar. Learn Python, Java &amp; Data Science with real-time projects and placement support." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.rohilnextgen.com/" />
-  <meta property="og:image" content="https://www.rohilnextgen.com/images/rohil_nextgen-removebg-preview.png" />
+  <meta property="og:image" content="https://www.rohilnextgen.com/optimized-images/rohil_nextgen-removebg-preview.webp" />
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Software Training Institute in Virudhunagar" />
-  <meta name="twitter:description" content="Career-focused IT training with placement support." />
-  <meta name="twitter:image" content="https://www.rohilnextgen.com/images/rohil_nextgen-removebg-preview.png" />
+  <meta name="twitter:title" content="Software Training Institute in Virudhunagar | Rohil NextGen" />
+  <meta name="twitter:description" content="Best software training institute in Virudhunagar. Learn Python, Java &amp; Data Science with real-time projects and placement support." />
+  <meta name="twitter:image" content="https://www.rohilnextgen.com/optimized-images/rohil_nextgen-removebg-preview.webp" />
 
   <!-- Geo -->
   <meta name="geo.region" content="IN-TN" />
@@ -64,20 +58,14 @@
   <meta name="geo.position" content="9.5851;77.9570" />
 
   <!-- Icons -->
-  <link rel="icon" href="https://www.rohilnextgen.com/images/rohil_nextgen-removebg-preview.png" />
-  <link rel="apple-touch-icon" href="https://www.rohilnextgen.com/images/rohil_nextgen-removebg-preview.png" />
-       <link rel="icon" type="image/webp"
-            href="./optimized-images/rohil_nextgen-removebg-preview.webp">
-  <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet" />
-
+  <link rel="icon" type="image/webp" href="./optimized-images/rohil_nextgen-removebg-preview.webp" />
+  <link rel="apple-touch-icon" href="./optimized-images/rohil_nextgen-removebg-preview.webp" />
   <!-- CSS -->
   <link rel="stylesheet" href="./style.css" />
 
-  <!-- Font Awesome -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <!-- Font Awesome (non-blocking for faster FCP/LCP) -->
+  <link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" onload="this.onload=null;this.rel='stylesheet'" />
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" /></noscript>
 
   <!-- Structured Data -->
   <script type="application/ld+json">
@@ -87,7 +75,7 @@
         "@id": "https://www.rohilnextgen.com/#organization",
         "name": "Rohil NextGen",
         "url": "https://www.rohilnextgen.com/",
-        "logo": "https://www.rohilnextgen.com/images/rohil_nextgen-removebg-preview.png",
+        "logo": "https://www.rohilnextgen.com/optimized-images/rohil_nextgen-removebg-preview.webp",
         "description": "Software training institute in Virudhunagar offering Python, Java and Data Science courses.",
         "telephone": "+919751867879",
         "email": "admin@rohiltechnologies.com",
@@ -111,14 +99,14 @@
       }
     </script>
 
-  <!-- EmailJS SDK -->
-  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+  <!-- EmailJS SDK (deferred so it never blocks first paint) -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js" defer></script>
 
   <style>
     :root {
-      --primary-red: #d40404;
-      --dark-red: #a80303;
-      --light-red: #ffeded;
+      --primary-red: #D01031;
+      --dark-red: #A50D28;
+      --light-red: #FCECEF;
       --white: #ffffff;
       --light-gray: #f5f5f5;
       --dark-gray: #333333;
@@ -168,7 +156,7 @@
 
     .dropdown-item:hover {
       background: var(--light-gray);
-      color: rgb(212, 8, 8);
+      color: rgb(208, 16, 49);
     }
 
     /* Mobile Dropdown Styles */
@@ -194,6 +182,19 @@
       }
     }
 
+    /* Visually Hidden Utility for Accessible Labels */
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
     /* Chat Widget Styles - LEFT SIDE */
     .chat-widget {
       position: fixed;
@@ -209,6 +210,7 @@
           var(--primary-red));
       width: 60px;
       height: 60px;
+      border: none;
       color: white;
       border-radius: 50%;
       display: flex;
@@ -217,8 +219,13 @@
       cursor: pointer;
       box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
       transition: all 0.3s ease;
-      color: white;
       font-size: 24px;
+    }
+
+    .chat-toggle:focus-visible,
+    .back-to-top:focus-visible {
+      outline: 3px solid var(--dark-red);
+      outline-offset: 3px;
     }
 
     .chat-toggle:hover {
@@ -249,7 +256,8 @@
       align-items: center;
     }
 
-    .chat-header h3 {
+    .chat-header h3,
+    .chat-header .chat-title {
       margin: 0;
       font-size: 16px;
       font-weight: 600;
@@ -384,7 +392,7 @@
       display: none;
       padding: 10px 15px;
       font-style: italic;
-      color: #777;
+      color: #595959;
       font-size: 12px;
     }
 
@@ -394,7 +402,7 @@
 
     .typing-dots span {
       animation: typing 1.4s infinite;
-      opacity: 0.6;
+      opacity: 0.85;
     }
 
     .typing-dots span:nth-child(2) {
@@ -410,7 +418,7 @@
       0%,
       60%,
       100% {
-        opacity: 0.6;
+        opacity: 0.85;
       }
 
       30% {
@@ -450,7 +458,7 @@
 
     .course-duration {
       font-size: 12px;
-      color: #777;
+      color: #595959;
     }
 
     .course-details {
@@ -559,14 +567,14 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      box-shadow: 0 10px 30px rgba(212, 8, 8, 0.1);
+      box-shadow: 0 10px 30px rgba(208, 16, 49, 0.10);
       transition: all 0.3s ease;
       border: 3px solid transparent;
     }
 
     .course-icon-container:hover {
       border-color: var(--primary-red);
-      box-shadow: 0 15px 40px rgba(212, 8, 8, 0.2);
+      box-shadow: 0 15px 40px rgba(208, 16, 49, 0.20);
     }
 
     .course-icon {
@@ -621,7 +629,7 @@
     .trending-dot.active {
       background-color: var(--primary-red);
       transform: scale(1.2);
-      box-shadow: 0 0 10px rgba(212, 8, 8, 0.3);
+      box-shadow: 0 0 10px rgba(208, 16, 49, 0.30);
     }
 
     /* Touch/swipe indicators for mobile */
@@ -805,7 +813,8 @@
         padding: 12px 15px;
       }
 
-      .chat-header h3 {
+      .chat-header h3,
+      .chat-header .chat-title {
         font-size: 15px;
       }
 
@@ -865,7 +874,8 @@
         padding: 10px 12px;
       }
 
-      .chat-header h3 {
+      .chat-header h3,
+      .chat-header .chat-title {
         font-size: 14px;
       }
 
@@ -960,7 +970,8 @@
       margin-bottom: 16px;
     }
 
-    .enquiry-field label {
+    .enquiry-field label,
+    .enquiry-field .enquiry-group-label {
       display: block;
       font-size: 0.9rem;
       font-weight: 600;
@@ -982,14 +993,14 @@
     }
 
     .enquiry-field input::placeholder {
-      color: #aaa;
+      color: #595959;
     }
 
     .enquiry-field input:focus,
     .enquiry-field select:focus {
       border-color: var(--primary-red);
       outline: none;
-      box-shadow: 0 0 0 3px rgba(212, 4, 4, 0.15);
+      box-shadow: 0 0 0 3px rgba(208, 16, 49, 0.15);
     }
 
     .enquiry-btn {
@@ -1135,7 +1146,8 @@
       margin-right: 30px;
     }
 
-    .newsletter-content h3 {
+    .newsletter-content h3,
+    .newsletter-content .newsletter-heading {
       font-size: 24px;
       margin-bottom: 10px;
       font-weight: 600;
@@ -1143,9 +1155,9 @@
 
     .newsletter-content p {
       font-size: 16px;
-      opacity: 0.9;
+      opacity: 1;
       margin-bottom: 0;
-      color: white;
+      color: #ffffff;
     }
 
     .newsletter-form {
@@ -1200,15 +1212,15 @@
     }
 
     .newsletter-success {
-      background-color: rgba(46, 204, 113, 0.2);
-      color: white;
-      border: 1px solid #2ecc71;
+      background-color: #14532d;
+      color: #ffffff;
+      border: 1px solid #86efac;
     }
 
     .newsletter-error {
-      background-color: rgba(231, 76, 60, 0.2);
-      color: #ffcccb;
-      border: 1px solid #e74c3c;
+      background-color: #7f1d1d;
+      color: #ffffff;
+      border: 1px solid #fecaca;
     }
 
     /* Responsive adjustments for newsletter */
@@ -1477,7 +1489,8 @@
       padding-top: 20px;
     }
 
-    .student-info h3 {
+    .student-info h3,
+    .student-info .student-name {
       margin: 0 0 5px;
 
       color: #222;
@@ -1486,7 +1499,7 @@
     }
 
     .student-info span {
-      color: #777;
+      color: #595959;
       font-size: 12px;
     }
 
@@ -1830,7 +1843,7 @@
 
     .mode-card:hover {
       transform: translateY(-8px);
-      box-shadow: 0 12px 28px rgba(212, 4, 4, 0.18);
+      box-shadow: 0 12px 28px rgba(208, 16, 49, 0.18);
     }
 
     .mode-card-icon {
@@ -1846,10 +1859,12 @@
       justify-content: center;
     }
 
-    .mode-card h3 {
+    .mode-card h3,
+    .mode-card .mode-card-title {
       font-size: 1.25rem;
       color: var(--dark-gray);
       margin-bottom: 10px;
+      font-weight: 700;
     }
 
     .mode-card p {
@@ -1908,7 +1923,7 @@
     }
 
     .enquiry-choice .choice input:focus-visible+span {
-      box-shadow: 0 0 0 3px rgba(212, 4, 4, 0.25);
+      box-shadow: 0 0 0 3px rgba(208, 16, 49, 0.25);
     }
 
     /* --- FIX FOR TRENDING COURSE IMAGES --- */
@@ -1956,7 +1971,7 @@
     .rn-snip-text h2 {
       font-size: 34px;
       line-height: 1.25;
-      color: var(--primary-red, #d40404);
+      color: var(--primary-red, #D01031);
       margin: 0 0 14px;
       font-weight: 700
     }
@@ -1984,14 +1999,14 @@
     }
 
     .rn-snip-list i {
-      color: var(--primary-red, #d40404)
+      color: var(--primary-red, #D01031)
     }
 
     .rn-snip-btn {
       display: inline-flex;
       align-items: center;
       gap: 10px;
-      background: var(--primary-red, #d40404);
+      background: var(--primary-red, #D01031);
       color: #fff;
       padding: 13px 26px;
       border-radius: 8px;
@@ -2001,7 +2016,7 @@
     }
 
     .rn-snip-btn:hover {
-      background: var(--dark-red, #a80303);
+      background: var(--dark-red, #A50D28);
       transform: translateY(-2px)
     }
 
@@ -2010,7 +2025,7 @@
       min-width: min(380px, 100%);
       background: #fff;
       border-radius: 14px;
-      border-top: 5px solid var(--primary-red, #d40404);
+      border-top: 5px solid var(--primary-red, #D01031);
       box-shadow: 0 10px 30px rgba(0, 0, 0, .12);
       overflow: hidden
     }
@@ -2054,11 +2069,11 @@
     }
 
     .rn-tab:hover {
-      color: var(--primary-red, #d40404)
+      color: var(--primary-red, #D01031)
     }
 
     .rn-tab[aria-selected="true"] {
-      background: var(--primary-red, #d40404);
+      background: var(--primary-red, #D01031);
       color: #fff
     }
 
@@ -2077,13 +2092,13 @@
     }
 
     .rn-copy:hover {
-      background: var(--primary-red, #d40404);
+      background: var(--primary-red, #D01031);
       color: #fff
     }
 
     .rn-tab:focus-visible,
     .rn-copy:focus-visible {
-      outline: 2px solid var(--primary-red, #d40404);
+      outline: 2px solid var(--primary-red, #D01031);
       outline-offset: 2px
     }
 
@@ -2106,7 +2121,7 @@
     }
 
     .rn-code .c {
-      color: #8a8a8a
+      color: #b0b0b0
     }
 
     .rn-out {
@@ -2129,232 +2144,465 @@
     }
 
 
-/* Testimonial Student Images */
+    /* Testimonial Student Images */
 
-.testimonial-card {
-  overflow: hidden;
-}
+    .testimonial-card {
+      overflow: hidden;
+    }
 
-.testimonial-image {
-  width: 100%;
-  height: 190px;
-  margin-bottom: 18px;
-  overflow: hidden;
-  border-radius: 12px;
-  background: #f1f1f1;
-}
+    .testimonial-image {
+      width: 100%;
+      height: 190px;
+      margin-bottom: 18px;
+      overflow: hidden;
+      border-radius: 12px;
+      background: #f1f1f1;
+    }
 
-.testimonial-image img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center;
-  transition: transform 0.4s ease;
-}
+    .testimonial-image img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      transition: transform 0.4s ease;
+    }
 
-.testimonial-card:hover .testimonial-image img {
-  transform: scale(1.04);
-}
+    .testimonial-card:hover .testimonial-image img {
+      transform: scale(1.04);
+    }
 
-@media (max-width: 768px) {
-  .testimonial-image {
-    height: 170px;
-  }
-}
-.rn-editor{
-  display:block; width:100%; min-height:260px; resize:vertical;
-  margin:0; padding:22px; border:0; outline:none;
-  background:#2b2b2b; color:#e8e8e8;
-  font:14px/1.75 Consolas,'Courier New',monospace;
-  tab-size:4; box-sizing:border-box; white-space:pre; overflow:auto;
-}
-.rn-editor:focus{ box-shadow:inset 0 0 0 2px rgba(212,4,4,.5) }
-.rn-run{
-  background:var(--primary-red,#d40404); color:#fff; border:0;
-  border-radius:6px; padding:7px 14px; cursor:pointer;
-  font-size:.8rem; font-weight:600; font-family:inherit; flex:none;
-  transition:background .3s;
-}
-.rn-run:hover{ background:var(--dark-red,#a80303) }
-.rn-run:disabled{ opacity:.6; cursor:wait }
-.rn-out{
-  margin:0; min-height:90px; max-height:220px; overflow:auto;
-  padding:14px 22px; background:#1f1f1f; color:#a5e075;
-  font:13px/1.6 Consolas,monospace; white-space:pre-wrap; word-break:break-word;
-}
-.rn-out.err{ color:#ff9b9b }
+    @media (max-width: 768px) {
+      .testimonial-image {
+        height: 170px;
+      }
+    }
 
-/* Mobile View Fix for Code Editor Bar */
-@media (max-width: 768px) {
-  .rn-bar {
-    flex-wrap: wrap; /* Tabs and buttons should wrap to next line */
-    gap: 10px;
-    padding: 10px;
-  }
+    .rn-editor {
+      display: block;
+      width: 100%;
+      min-height: 260px;
+      resize: vertical;
+      margin: 0;
+      padding: 22px;
+      border: 0;
+      outline: none;
+      background: #2b2b2b;
+      color: #e8e8e8;
+      font: 14px/1.75 Consolas, 'Courier New', monospace;
+      tab-size: 4;
+      box-sizing: border-box;
+      white-space: pre;
+      overflow: auto;
+    }
 
-  .rn-tabs {
-    order: 3; /* Tabs should come below the buttons */
-    width: 100%;
-    margin-left: 0;
-    padding-top: 8px;
-    border-top: 1px solid #eee;
-    overflow-x: auto; /* Allow horizontal scroll if tabs are more */
-    -webkit-overflow-scrolling: touch;
-  }
+    .rn-editor:focus {
+      box-shadow: inset 0 0 0 2px rgba(212, 4, 4, .5)
+    }
 
-  /* Run and Copy buttons-a right side-la align panna */
-  .rn-run {
-    margin-left: auto; 
-  }
-  
-  .rn-copy {
-    margin-right: 0;
-  }
-}
+    .rn-run {
+      background: var(--primary-red, #D01031);
+      color: #fff;
+      border: 0;
+      border-radius: 6px;
+      padding: 7px 14px;
+      cursor: pointer;
+      font-size: .8rem;
+      font-weight: 600;
+      font-family: inherit;
+      flex: none;
+      transition: background .3s;
+    }
+
+    .rn-run:hover {
+      background: var(--dark-red, #A50D28)
+    }
+
+    .rn-run:disabled {
+      opacity: .6;
+      cursor: wait
+    }
+
+    .rn-out {
+      margin: 0;
+      min-height: 90px;
+      max-height: 220px;
+      overflow: auto;
+      padding: 14px 22px;
+      background: #1f1f1f;
+      color: #a5e075;
+      font: 13px/1.6 Consolas, monospace;
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+
+    .rn-out.err {
+      color: #ff9b9b
+    }
+
+    /* Mobile View Fix for Code Editor Bar */
+    @media (max-width: 768px) {
+      .rn-bar {
+        flex-wrap: wrap;
+        /* Tabs and buttons should wrap to next line */
+        gap: 10px;
+        padding: 10px;
+      }
+
+      .rn-tabs {
+        order: 3;
+        /* Tabs should come below the buttons */
+        width: 100%;
+        margin-left: 0;
+        padding-top: 8px;
+        border-top: 1px solid #eee;
+        overflow-x: auto;
+        /* Allow horizontal scroll if tabs are more */
+        -webkit-overflow-scrolling: touch;
+      }
+
+      /* Run and Copy buttons-a right side-la align panna */
+      .rn-run {
+        margin-left: auto;
+      }
+
+      .rn-copy {
+        margin-right: 0;
+      }
+    }
+
+    .overview-content .section-title .hero-tagline {
+      font-size: 1.5rem;
+      color: var(--primary-red);
+      margin-bottom: 15px;
+      font-weight: 700;
+    }
+
+    .feature-card .feature-card-title {
+      font-size: 1.5rem;
+      margin-bottom: 15px;
+      color: var(--text-black);
+      font-weight: 600;
+    }
+
+    @media (max-width: 768px) {
+      .overview-content .section-title .hero-tagline {
+        font-size: 2rem;
+      }
+
+      .feature-card .feature-card-title {
+        font-size: 1.3rem;
+      }
+    }
   </style>
 
 
-  <!-- Meta Pixel Code -->
+  <!-- Meta Pixel Code (stub queues events immediately; script deferred until after load/idle) -->
   <script>
-    !function (f, b, e, v, n, t, s) {
-      if (f.fbq) return; n = f.fbq = function () {
-        n.callMethod ?
-        n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+    !function (f) {
+      if (f.fbq) return;
+      var n = f.fbq = function () {
+        n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments);
       };
-      if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0';
-      n.queue = []; t = b.createElement(e); t.async = !0;
-      t.src = v; s = b.getElementsByTagName(e)[0];
-      s.parentNode.insertBefore(t, s)
-    }(window, document, 'script',
-      'https://connect.facebook.net/en_US/fbevents.js');
-    fbq('init', '2068205667229556');
-    fbq('track', 'PageView');
+      if (!f._fbq) f._fbq = n;
+      n.push = n;
+      n.loaded = !0;
+      n.version = "2.0";
+      n.queue = [];
+    }(window);
+    fbq("init", "2068205667229556");
+    fbq("track", "PageView");
   </script>
-  <noscript><img height="1" width="1" style="display:none"
+  <noscript><img alt="" height="1" width="1" style="display:none"
       src="https://www.facebook.com/tr?id=2068205667229556&ev=PageView&noscript=1" /></noscript>
   <!-- End Meta Pixel Code -->
+  <style>
+    /* Gallery Preview Section */
+    .gallery-preview-section {
+      padding: 70px 20px;
+      background-color: var(--white);
+    }
+
+    .gallery-preview-container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .gallery-marquee {
+      width: 100%;
+      overflow: hidden;
+      padding: 10px 0 18px;
+    }
+
+    .gallery-marquee-track {
+      display: flex;
+      width: max-content;
+      gap: 24px;
+      padding-right: 24px;
+      animation: gallery-marquee-scroll 38s linear infinite;
+    }
+
+    .gallery-marquee:hover .gallery-marquee-track {
+      animation-play-state: paused;
+    }
+
+    @keyframes gallery-marquee-scroll {
+      from {
+        transform: translateX(0);
+      }
+
+      to {
+        transform: translateX(-50%);
+      }
+    }
+
+    .gallery-preview-card {
+      flex: 0 0 auto;
+      width: 300px;
+      height: 210px;
+      border-radius: 14px;
+      overflow: hidden;
+      background-color: var(--light-gray);
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.09);
+      border: 2px solid transparent;
+      transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+    }
+
+    .gallery-preview-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--primary-red);
+      box-shadow: 0 14px 30px rgba(208, 16, 49, 0.18);
+    }
+
+    .gallery-preview-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.4s ease;
+    }
+
+    .gallery-preview-card:hover img {
+      transform: scale(1.06);
+    }
+
+    .gallery-preview-action {
+      text-align: center;
+      margin-top: 30px;
+    }
+
+    .gallery-view-more-btn {
+      display: inline-block;
+      background-color: #D01031;
+      color: #FFFFFF;
+      padding: 13px 34px;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: 600;
+      text-decoration: none;
+      box-shadow: 0 6px 18px rgba(208, 16, 49, 0.25);
+      transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .gallery-view-more-btn:hover {
+      background-color: #A50D28;
+      transform: translateY(-3px);
+      box-shadow: 0 10px 24px rgba(208, 16, 49, 0.35);
+    }
+
+    @media (max-width: 992px) {
+      .gallery-preview-card {
+        width: 260px;
+        height: 185px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .gallery-preview-section {
+        padding: 50px 15px;
+      }
+
+      .gallery-marquee-track {
+        gap: 16px;
+        padding-right: 16px;
+        animation-duration: 30s;
+      }
+
+      .gallery-preview-card {
+        width: 225px;
+        height: 160px;
+      }
+    }
+
+    /* Explore Roadmap Button */
+    .hero-roadmap-action {
+      margin-top: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      align-items: center;
+    }
+
+    .roadmap-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background-color: #D01031;
+      color: #FFFFFF;
+      border: 2px solid #D01031;
+      border-radius: 8px;
+      padding: 13px 28px;
+      font-family: Georgia;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: 0 6px 18px rgba(208, 16, 49, 0.22);
+      transition: background-color 0.3s ease, border-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .roadmap-btn:hover {
+      background-color: #A50D28;
+      border-color: #A50D28;
+      transform: translateY(-3px);
+      box-shadow: 0 10px 24px rgba(208, 16, 49, 0.32);
+    }
+
+    .roadmap-btn:focus-visible {
+      outline: 3px solid rgba(208, 16, 49, 0.3);
+      outline-offset: 2px;
+    }
+
+    @media (max-width: 768px) {
+      .hero-roadmap-action {
+        margin-top: 20px;
+      }
+
+      .roadmap-btn {
+        width: 100%;
+        padding: 14px 24px;
+      }
+    }
+  </style>
+  <link rel="stylesheet" href="./components.css" />
+  <style>
+    /* WCAG 2 AA contrast override for shared footer on homepage */
+    .tech-footer {
+      background: linear-gradient(rgba(38, 38, 42, 0.95), rgba(52, 46, 48, 0.98)),
+        url("https://images.unsplash.com/photo-1550745165-9bc0b252726f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80");
+      background-size: cover;
+      background-position: center;
+    }
+
+    .tech-footer .footer-column p,
+    .tech-footer .footer-links a,
+    .tech-footer .footer-bottom p {
+      color: rgba(255, 255, 255, 0.96);
+    }
+
+    .tech-footer .footer-links a:hover {
+      color: #ffb3be;
+    }
+
+    /* Prevent CSS background-image eager download of all 7 hero slides during LCP */
+    #home.carousel .carousel-item:nth-child(1),
+    #home.carousel .carousel-item:nth-child(2),
+    #home.carousel .carousel-item:nth-child(3),
+    #home.carousel .carousel-item:nth-child(4),
+    #home.carousel .carousel-item:nth-child(5),
+    #home.carousel .carousel-item:nth-child(6),
+    #home.carousel .carousel-item:nth-child(7) {
+      background-image: none;
+    }
+
+    #home.carousel .carousel-slide-img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      z-index: 0;
+    }
+
+    #home.carousel .carousel-controls {
+      z-index: 4;
+    }
+  </style>
+  <script src="./components.js"></script>
 </head>
 
 <body>
   <!-- Top Bar -->
-  <div class="top-bar">
-    <div class="top-bar-container">
-      <div class="contact-info">
-        <div>
-          <i class="fas fa-map-marker-alt"></i><span>Virudhunagar</span>
+  <header>
+    <div class="top-bar">
+      <div class="top-bar-container">
+        <div class="contact-info">
+          <div>
+            <i class="fas fa-map-marker-alt" aria-hidden="true"></i><span>Virudhunagar</span>
+          </div>
+          <div>
+            <i class="fas fa-envelope" aria-hidden="true"></i><span>admin@rohiltechnologies.com</span>
+          </div>
+          <div><i class="fas fa-phone" aria-hidden="true"></i><span>+91 97518 67879</span></div>
         </div>
-        <div>
-          <i class="fas fa-envelope"></i><span>admin@rohiltechnologies.com</span>
-        </div>
-        <div><i class="fas fa-phone"></i><span>+91 97518 67879</span></div>
-      </div>
-      <div class="social-icons">
-        <a href="https://www.facebook.com/profile.php?id=61574571321905" aria-label="Facebook"><i
-            class="fab fa-facebook-f"></i></a>
-        <a href="https://www.instagram.com/rohil_nextgen/" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-        <a href="https://youtube.com/@rohiltechdigitalteam?si=ziFJIu4UCkfetVE1" aria-label="YouTube"><i
-            class="fab fa-youtube"></i></a>
-        <!-- LinkedIn -->
-        <a href="https://www.linkedin.com/in/sofia-deepanraj-37740a3b3/" aria-label="LinkedIn" target="_blank">
-          <i class="fab fa-linkedin-in"></i>
-        </a>
+        <div class="social-icons">
+          <a href="https://www.facebook.com/profile.php?id=61574571321905" aria-label="Facebook"><i
+              class="fab fa-facebook-f" aria-hidden="true"></i></a>
+          <a href="https://www.instagram.com/rohil_nextgen/" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+          <a href="https://youtube.com/@rohiltechdigitalteam?si=ziFJIu4UCkfetVE1" aria-label="YouTube"><i
+              class="fab fa-youtube" aria-hidden="true"></i></a>
+          <!-- LinkedIn -->
+          <a href="https://www.linkedin.com/in/sofia-deepanraj-37740a3b3/" aria-label="LinkedIn" target="_blank" rel="noopener">
+            <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+          </a>
 
-        <!-- Twitter / X -->
-        <a href="https://x.com/RNextgen86200" aria-label="Twitter" target="_blank">
-          <i class="fab fa-x-twitter"></i>
-        </a>
+          <!-- Twitter / X -->
+          <a href="https://x.com/RNextgen86200" aria-label="Twitter" target="_blank" rel="noopener">
+            <i class="fab fa-x-twitter" aria-hidden="true"></i>
+          </a>
+        </div>
       </div>
     </div>
-  </div>
+  </header>
 
   <!-- Navigation -->
-  <nav class="navbar">
-    <div class="nav-container">
-      <div class="logo">
-        <div class="logo" style="display: flex; align-items: center">
-    <img src="./optimized-images/rohil_nextgen-removebg-preview.webp"
-     alt="Rohil NextGen Logo"
-     width="120"
-     height="60"
-     loading="eager"
-     decoding="async">
-        </div>
-      </div>
+  <div id="rn-navbar"></div>
+  <script>RohilComponents.mountNavbar();</script>
 
-      <ul class="nav-menu">
-        <li class="nav-item">
-          <a href="index.html" class="nav-link active" aria-current="page">Home</a>
-        </li>
-        <li class="nav-item">
-          <a href="gallery.html" class="nav-link">Gallery</a>
-        </li>
-        <li class="nav-item dropdown-parent">
-          <a href="#" class="nav-link dropdown-toggle">Courses <i class="fas fa-chevron-down"></i></a>
-          <div class="dropdown">
-            <a href="classic.html" class="dropdown-item">Classic</a>
-            <a href="professional.html" class="dropdown-item">Professional</a>
-            <a href="expert.html" class="dropdown-item">Expert</a>
-            <a href="internship.html" class="dropdown-item">Internship</a>
-          </div>
-        </li>
-        <li class="nav-item">
-          <a href="browsecourse.html" class="nav-link">Browse Courses</a>
-        </li>
-        <li class="nav-item dropdown-parent">
-          <a href="#" class="nav-link dropdown-toggle">Support <i class="fas fa-chevron-down"></i></a>
-          <div class="dropdown">
-            <a href="placement.html" class="dropdown-item">Placement
-              Training</a>
-            <a href="companies.html" class="dropdown-item">Tied-up
-              Companies</a>
-            <a href="colleges.html" class="dropdown-item">Tied-up Colleges</a>
-            <a href="placement-success.html" class="dropdown-item">Placement
-              Success</a>
-          </div>
-        </li>
-        <li class="nav-item">
-          <a href="techblog.html" class="nav-link">Techblog</a>
-        </li>
-        <!-- <li class="nav-item">
-            
-          </li> -->
-        <li class="nav-item">
-          <a href="career.html" class="nav-link"> Careers</a>
-        </li>
-        <li class="nav-item">
-          <a href="contact.html" class="nav-link">Contact</a>
-        </li>
-      </ul>
-
-      <div class="hamburger" aria-label="Toggle menu">
-        <i class="fas fa-bars"></i>
-      </div>
-    </div>
-  </nav>
-
+  <main id="main-content">
   <!-- Carousel - FIXED: Single H1 in overview section only -->
   <section class="carousel" id="home">
     <div class="carousel-inner">
       <div class="carousel-item active">
+        <picture>
+          <source srcset="./carosuel/carosuel-960.avif 960w, ./carosuel/carosuel.avif 1600w" sizes="100vw" type="image/avif" />
+          <source srcset="./carosuel/carosuel-960.webp 960w, ./carosuel/carosuel.webp 1600w" sizes="100vw" type="image/webp" />
+          <img src="./carosuel/carosuel.webp"
+            alt="Rohil NextGen Software Training Institute in Virudhunagar"
+            class="carousel-slide-img"
+            width="1600" height="896"
+            fetchpriority="high" loading="eager" decoding="sync" />
+        </picture>
         <div class="carousel-content"></div>
       </div>
-      <div class="carousel-item">
+      <div class="carousel-item" data-bg="./carosuel/carosuel1.webp">
         <div class="carousel-content"></div>
       </div>
-      <div class="carousel-item">
+      <div class="carousel-item" data-bg="./carosuel/carosuel2.webp">
         <div class="carousel-content"></div>
       </div>
-      <div class="carousel-item">
+      <div class="carousel-item" data-bg="./carosuel/carosuel3.webp">
         <div class="carousel-content"></div>
       </div>
-      <div class="carousel-item">
+      <div class="carousel-item" data-bg="./carosuel/carosuel4.webp">
         <div class="carousel-content"></div>
       </div>
-      <div class="carousel-item">
+      <div class="carousel-item" data-bg="./carosuel/carosuel5.webp">
         <div class="carousel-content"></div>
       </div>
-      <div class="carousel-item">
+      <div class="carousel-item" data-bg="./carosuel/carosuel6.webp">
         <div class="carousel-content"></div>
       </div>
     </div>
@@ -2391,14 +2639,14 @@
         <div class="overview-content">
           <div class="section-title">
             <h1>
-              Software Training & Career-Focused IT Courses in Virudhunagar
+              Industry Training & Career-Focused IT Courses in Virudhunagar
             </h1>
-            <h2>Celebrating Eight Years of Excellence in Virudhunagar</h2>
+            <div class="hero-tagline">Celebrating Eight Years of Excellence in Virudhunagar</div>
           </div>
           <div class="highlight-box seo-optimized-text">
             <p>
               Rohil NextGen provides
-              <strong style="color: var(--primary-red)">software training and
+              <strong style="color: var(--primary-red)">Industry training and
                 career-focused IT courses in
                 Virudhunagar</strong>
               designed to help students build strong technical skills and
@@ -2427,12 +2675,15 @@
               we offer comprehensive programs with hands-on experience.
             </p>
           </div>
+          <div class="hero-roadmap-action">
+            <button type="button" class="roadmap-btn">Explore Roadmap</button>
+          </div>
         </div>
 
         <!-- Right column: Free Demo form -->
         <div class="overview-right">
           <div class="enquiry-card">
-            <h2 class="enquiry-title">Book Your Free Demo Class</h2>
+            <p class="enquiry-title">Book Your Free Demo Class</p>
             <p class="enquiry-sub">Share your details and we will connect with
               you on WhatsApp.</p>
 
@@ -2448,16 +2699,16 @@
                 </div>
               </div>
 
-              <div class="enquiry-field">
-                <label>Interested In</label>
+              <div class="enquiry-field" role="group" aria-labelledby="enqTypeLabel">
+                <span class="enquiry-group-label" id="enqTypeLabel">Interested In</span>
                 <div class="enquiry-choice">
-                  <label class="choice">
-                    <input type="radio" name="enqType" value="Course" />
-                    <span><i class="fas fa-graduation-cap"></i> Course</span>
+                  <label class="choice" for="enqTypeCourse">
+                    <input type="radio" id="enqTypeCourse" name="enqType" value="Course" />
+                    <span><i class="fas fa-graduation-cap" aria-hidden="true"></i> Course</span>
                   </label>
-                  <label class="choice">
-                    <input type="radio" name="enqType" value="Internship" />
-                    <span><i class="fas fa-briefcase"></i> Internship</span>
+                  <label class="choice" for="enqTypeInternship">
+                    <input type="radio" id="enqTypeInternship" name="enqType" value="Internship" />
+                    <span><i class="fas fa-briefcase" aria-hidden="true"></i> Internship</span>
                   </label>
                 </div>
               </div>
@@ -2518,39 +2769,40 @@
     </div>
   </section>
 
-    <section class="rn-snip" id="code-snippet">
-      <div class="rn-snip-wrap">
-        <div class="rn-snip-text">
-          <h2>Start Writing Real Code from Day One</h2>
-         <p>Get hands-on experience and work on real-time projects in every course, including Python, Java, JavaScript, and Flutter. Don't just learn theory — write code, run it, and gain practical experience.</p>
-          <ul class="rn-snip-list">
-            <li><i class="fas fa-check-circle"></i> Live coding sessions</li>
-            <li><i class="fas fa-check-circle"></i> Real-time projects</li>
-            <li><i class="fas fa-check-circle"></i> Placement support</li>
-          </ul>
-          <a class="rn-snip-btn" href="contact.html"><i class="fab fa-whatsapp"></i> Book Free Demo Class</a>
+  <section class="rn-snip" id="code-snippet">
+    <div class="rn-snip-wrap">
+      <div class="rn-snip-text">
+        <h2>Start Writing Real Code from Day One</h2>
+        <p>Get hands-on experience and work on real-time projects in every course, including Python, Java, JavaScript,
+          and Flutter. Don't just learn theory — write code, run it, and gain practical experience.</p>
+        <ul class="rn-snip-list">
+          <li><i class="fas fa-check-circle"></i> Live coding sessions</li>
+          <li><i class="fas fa-check-circle"></i> Real-time projects</li>
+          <li><i class="fas fa-check-circle"></i> Placement support</li>
+        </ul>
+        <a class="rn-snip-btn" href="contact.html"><i class="fab fa-whatsapp"></i> Book Free Demo Class</a>
+      </div>
+
+      <div class="rn-win">
+        <div class="rn-bar">
+          <span class="rn-dot" style="background:#f87171"></span>
+          <span class="rn-dot" style="background:#fbbf24"></span>
+          <span class="rn-dot" style="background:#4ade80"></span>
+          <div class="rn-tabs" role="tablist" aria-label="Course code samples"></div>
+          <button class="rn-run" type="button" id="rnRun">▶ Run</button>
+          <button class="rn-copy" type="button">Copy</button>
         </div>
 
-<div class="rn-win">
-  <div class="rn-bar">
-    <span class="rn-dot" style="background:#f87171"></span>
-    <span class="rn-dot" style="background:#fbbf24"></span>
-    <span class="rn-dot" style="background:#4ade80"></span>
-    <div class="rn-tabs" role="tablist" aria-label="Course code samples"></div>
-    <button class="rn-run" type="button" id="rnRun">▶ Run</button>
-    <button class="rn-copy" type="button">Copy</button>
-  </div>
+        <label for="rnEditor" class="sr-only">Interactive code snippet editor</label>
+        <textarea id="rnEditor" class="rn-editor" spellcheck="false" autocomplete="off" autocapitalize="off"></textarea>
 
-  <textarea id="rnEditor" class="rn-editor" spellcheck="false"
-            autocomplete="off" autocapitalize="off"></textarea>
-
-  <pre class="rn-out" id="rnOut">Click ▶ Run to see the output</pre>
-</div>
+        <pre class="rn-out" id="rnOut">Click ▶ Run to see the output</pre>
       </div>
-    </section>
-  
+    </div>
+  </section>
 
-  
+
+
   <!-- UPDATED: Trending Courses Section - USING H2 -->
   <section class="trending-courses-section">
     <div class="trending-courses-container">
@@ -2565,8 +2817,8 @@
         <div class="trending-courses-track" id="trendingCoursesTrack">
           <!-- Course 1: UX & AI -->
           <div class="trending-course-item">
-            <a href="./expert9.html" class="course-icon-link" aria-label="UX & AI Course Details">
-              <div class="course-icon-container">
+            <a href="./expert9.html" class="course-icon-link">
+              <div class="course-icon-container" aria-hidden="true">
                 <div class="course-icon">
                   <i class="fas fa-brain"></i>
                   <!-- AI Icon -->
@@ -2579,8 +2831,8 @@
 
           <!-- Course 2: Testing -->
           <div class="trending-course-item">
-            <a href="./expert16.html" class="course-icon-link" aria-label="Software Testing Course Details">
-              <div class="course-icon-container">
+            <a href="./expert16.html" class="course-icon-link">
+              <div class="course-icon-container" aria-hidden="true">
                 <div class="course-icon">
                   <i class="fas fa-vial"></i>
                   <!-- Testing / QA Icon -->
@@ -2593,8 +2845,8 @@
 
           <!-- Course 3: Data Science -->
           <div class="trending-course-item">
-            <a href="./datascience.html" class="course-icon-link" aria-label="Data Science Course Details">
-              <div class="course-icon-container">
+            <a href="./datascience.html" class="course-icon-link">
+              <div class="course-icon-container" aria-hidden="true">
                 <div class="course-icon">
                   <i class="fas fa-chart-line"></i>
                   <!-- Data Science Icon -->
@@ -2607,8 +2859,8 @@
 
           <!-- Course 4: Data Analytics -->
           <div class="trending-course-item">
-            <a href="./data-analyse.html" class="course-icon-link" aria-label="Data Analytics Course Details">
-              <div class="course-icon-container">
+            <a href="./data-analyse.html" class="course-icon-link">
+              <div class="course-icon-container" aria-hidden="true">
                 <div class="course-icon">
                   <i class="fas fa-chart-pie"></i>
                   <!-- Data Analytics Icon -->
@@ -2621,8 +2873,8 @@
 
           <!-- Course 5: ODOO -->
           <div class="trending-course-item">
-            <a href="./expert22.html" class="course-icon-link" aria-label="ODOO ERP Course Details">
-              <div class="course-icon-container">
+            <a href="./expert22.html" class="course-icon-link">
+              <div class="course-icon-container" aria-hidden="true">
                 <div class="course-icon">ODOO</div>
               </div>
               <div class="course-name">ODOO ERP</div>
@@ -2632,8 +2884,8 @@
 
           <!-- Course 6: Digital Marketing -->
           <div class="trending-course-item">
-            <a href="./digitalmarket.html" class="course-icon-link" aria-label="Digital Marketing Course Details">
-              <div class="course-icon-container">
+            <a href="./digitalmarket.html" class="course-icon-link">
+              <div class="course-icon-container" aria-hidden="true">
                 <div class="course-icon">
                   <i class="fas fa-bullhorn"></i>
                   <!-- Digital Marketing Icon -->
@@ -2646,8 +2898,8 @@
 
           <!-- Course 7: LUA -->
           <div class="trending-course-item">
-            <a href="expert20.html" class="course-icon-link" aria-label="LUA Scripting Course Details">
-              <div class="course-icon-container">
+            <a href="expert20.html" class="course-icon-link">
+              <div class="course-icon-container" aria-hidden="true">
                 <div class="course-icon">LUA</div>
               </div>
               <div class="course-name">LUA Scripting</div>
@@ -2657,8 +2909,8 @@
 
           <!-- Course 8: Python -->
           <div class="trending-course-item">
-            <a href="./python-code.html" class="course-icon-link" aria-label="Python Programming Course Details">
-              <div class="course-icon-container">
+            <a href="./python-code.html" class="course-icon-link">
+              <div class="course-icon-container" aria-hidden="true">
                 <i class="fab fa-python course-icon"></i>
               </div>
               <div class="course-name">Python</div>
@@ -2668,8 +2920,8 @@
 
           <!-- Course 9: Java -->
           <div class="trending-course-item">
-            <a href="java-code.html" class="course-icon-link" aria-label="Java Programming Course Details">
-              <div class="course-icon-container">
+            <a href="java-code.html" class="course-icon-link">
+              <div class="course-icon-container" aria-hidden="true">
                 <i class="fab fa-java course-icon"></i>
               </div>
               <div class="course-name">Java</div>
@@ -2679,8 +2931,8 @@
 
           <!-- Course 10: JavaScript -->
           <div class="trending-course-item">
-            <a href="frontend.html" class="course-icon-link" aria-label="JavaScript Course Details">
-              <div class="course-icon-container">
+            <a href="frontend.html" class="course-icon-link">
+              <div class="course-icon-container" aria-hidden="true">
                 <i class="fab fa-js course-icon"></i>
               </div>
               <div class="course-name">JavaScript</div>
@@ -2690,8 +2942,8 @@
 
           <!-- Course 11: AI/ML -->
           <div class="trending-course-item">
-            <a href="ai-ml.html" class="course-icon-link" aria-label="AI/ML Course Details">
-              <div class="course-icon-container">
+            <a href="ai-ml.html" class="course-icon-link">
+              <div class="course-icon-container" aria-hidden="true">
                 <i class="fas fa-robot course-icon"></i>
               </div>
               <div class="course-name">AI/ML</div>
@@ -2701,8 +2953,8 @@
 
           <!-- Course 12: React -->
           <div class="trending-course-item">
-            <a href="./expert11.html" class="course-icon-link" aria-label="React JS Course Details">
-              <div class="course-icon-container">
+            <a href="./expert11.html" class="course-icon-link">
+              <div class="course-icon-container" aria-hidden="true">
                 <i class="fab fa-react course-icon"></i>
               </div>
               <div class="course-name">React</div>
@@ -2712,8 +2964,8 @@
 
           <!-- Course 13: Angular -->
           <div class="trending-course-item">
-            <a href="./expert10.html" class="course-icon-link" aria-label="Angular Course Details">
-              <div class="course-icon-container">
+            <a href="./expert10.html" class="course-icon-link">
+              <div class="course-icon-container" aria-hidden="true">
                 <i class="fab fa-angular course-icon"></i>
               </div>
               <div class="course-name">Angular</div>
@@ -2723,8 +2975,8 @@
 
           <!-- Course 14: Vue.js -->
           <div class="trending-course-item">
-            <a href="expert21.html" class="course-icon-link" aria-label="Vue.js Course Details">
-              <div class="course-icon-container">
+            <a href="expert21.html" class="course-icon-link">
+              <div class="course-icon-container" aria-hidden="true">
                 <i class="fab fa-vuejs course-icon"></i>
               </div>
               <div class="course-name">Vue.js</div>
@@ -2734,8 +2986,8 @@
 
           <!-- Course 15: Node.js (NOTE: link points to expert11.html like React - change to the correct Node.js page) -->
           <div class="trending-course-item">
-            <a href="expert11.html" class="course-icon-link" aria-label="Node.js Course Details">
-              <div class="course-icon-container">
+            <a href="expert11.html" class="course-icon-link">
+              <div class="course-icon-container" aria-hidden="true">
                 <i class="fab fa-node-js course-icon"></i>
               </div>
               <div class="course-name">Node.js</div>
@@ -2745,8 +2997,8 @@
 
           <!-- Course 16: Docker -->
           <div class="trending-course-item">
-            <a href="./cloud-devops.html" class="course-icon-link" aria-label="Docker Course Details">
-              <div class="course-icon-container">
+            <a href="./cloud-devops.html" class="course-icon-link">
+              <div class="course-icon-container" aria-hidden="true">
                 <i class="fab fa-docker course-icon"></i>
               </div>
               <div class="course-name">Docker</div>
@@ -2756,8 +3008,8 @@
 
           <!-- Course 17: Kubernetes -->
           <div class="trending-course-item">
-            <a href="./cloud-devops.html" class="course-icon-link" aria-label="Kubernetes Course Details">
-              <div class="course-icon-container">
+            <a href="./cloud-devops.html" class="course-icon-link">
+              <div class="course-icon-container" aria-hidden="true">
                 <div class="course-icon">K8s</div>
               </div>
               <div class="course-name">Kubernetes</div>
@@ -2767,8 +3019,8 @@
 
           <!-- Course 18: AWS -->
           <div class="trending-course-item">
-            <a href="./aws.html" class="course-icon-link" aria-label="AWS Cloud Course Details">
-              <div class="course-icon-container">
+            <a href="./aws.html" class="course-icon-link">
+              <div class="course-icon-container" aria-hidden="true">
                 <i class="fab fa-aws course-icon"></i>
               </div>
               <div class="course-name">AWS</div>
@@ -2778,8 +3030,8 @@
 
           <!-- Course 19: Azure -->
           <div class="trending-course-item">
-            <a href="./cloudcompute.html" class="course-icon-link" aria-label="Azure Cloud Course Details">
-              <div class="course-icon-container">
+            <a href="./cloudcompute.html" class="course-icon-link">
+              <div class="course-icon-container" aria-hidden="true">
                 <i class="fab fa-microsoft course-icon"></i>
               </div>
               <div class="course-name">Azure</div>
@@ -2789,8 +3041,8 @@
 
           <!-- Course 20: Cybersecurity -->
           <div class="trending-course-item">
-            <a href="./cybersecure.html" class="course-icon-link" aria-label="Cybersecurity Course Details">
-              <div class="course-icon-container">
+            <a href="./cybersecure.html" class="course-icon-link">
+              <div class="course-icon-container" aria-hidden="true">
                 <i class="fas fa-shield-alt course-icon"></i>
               </div>
               <div class="course-name">Cybersecurity</div>
@@ -2800,8 +3052,8 @@
 
           <!-- Course 21: Blockchain -->
           <div class="trending-course-item">
-            <a href="./blockchain.html" class="course-icon-link" aria-label="Blockchain Course Details">
-              <div class="course-icon-container">
+            <a href="./blockchain.html" class="course-icon-link">
+              <div class="course-icon-container" aria-hidden="true">
                 <i class="fas fa-link course-icon"></i>
               </div>
               <div class="course-name">Blockchain</div>
@@ -2811,8 +3063,8 @@
 
           <!-- Course 22: Flutter -->
           <div class="trending-course-item">
-            <a href="./flutter.html" class="course-icon-link" aria-label="Flutter Course Details">
-              <div class="course-icon-container">
+            <a href="./flutter.html" class="course-icon-link">
+              <div class="course-icon-container" aria-hidden="true">
                 <i class="fas fa-mobile-alt course-icon"></i>
               </div>
               <div class="course-name">Flutter</div>
@@ -2822,8 +3074,8 @@
 
           <!-- Course 23: Swift -->
           <div class="trending-course-item">
-            <a href="./mobileapp.html" class="course-icon-link" aria-label="Swift iOS Course Details">
-              <div class="course-icon-container">
+            <a href="./mobileapp.html" class="course-icon-link">
+              <div class="course-icon-container" aria-hidden="true">
                 <i class="fab fa-swift course-icon"></i>
               </div>
               <div class="course-name">Swift</div>
@@ -2833,8 +3085,8 @@
 
           <!-- Course 24: Kotlin -->
           <div class="trending-course-item">
-            <a href="./mobileapp.html" class="course-icon-link" aria-label="Kotlin Android Course Details">
-              <div class="course-icon-container">
+            <a href="./mobileapp.html" class="course-icon-link">
+              <div class="course-icon-container" aria-hidden="true">
                 <div class="course-icon">KT</div>
               </div>
               <div class="course-name">Kotlin</div>
@@ -2844,8 +3096,8 @@
 
           <!-- Course 25: Devops -->
           <div class="trending-course-item">
-            <a href="./cloud-devops.html" class="course-icon-link" aria-label="DevOps Course Details">
-              <div class="course-icon-container">
+            <a href="./cloud-devops.html" class="course-icon-link">
+              <div class="course-icon-container" aria-hidden="true">
                 <div class="course-icon">
                   <i class="fas fa-tools"></i>
                   <!-- DevOps Icon -->
@@ -2858,8 +3110,8 @@
 
           <!-- Course 26: Embedded Systems -->
           <div class="trending-course-item">
-            <a href="./professional-embedded.html" class="course-icon-link" aria-label="Embedded Systems Course Details">
-              <div class="course-icon-container">
+            <a href="./professional-embedded.html" class="course-icon-link">
+              <div class="course-icon-container" aria-hidden="true">
                 <div class="course-icon">
                   <i class="fas fa-microchip"></i>
                 </div>
@@ -2871,8 +3123,8 @@
 
           <!-- Course 27: VLSI Design -->
           <div class="trending-course-item">
-            <a href="./vlsi.html" class="course-icon-link" aria-label="VLSI Design Course Details">
-              <div class="course-icon-container">
+            <a href="./classic-vlsi.html" class="course-icon-link">
+              <div class="course-icon-container" aria-hidden="true">
                 <div class="course-icon">
                   <i class="fas fa-sitemap"></i>
                 </div>
@@ -2884,8 +3136,8 @@
 
           <!-- Course 28: AutoCAD -->
           <div class="trending-course-item">
-            <a href="./autocad.html" class="course-icon-link" aria-label="AutoCAD Course Details">
-              <div class="course-icon-container">
+            <a href="./autocad.html" class="course-icon-link">
+              <div class="course-icon-container" aria-hidden="true">
                 <div class="course-icon">
                   <i class="fas fa-drafting-compass"></i>
                 </div>
@@ -2897,8 +3149,8 @@
 
           <!-- Course 29: Internet of Things (IoT) -->
           <div class="trending-course-item">
-            <a href="./iot.html" class="course-icon-link" aria-label="Internet of Things Course Details">
-              <div class="course-icon-container">
+            <a href="./classic-iot.html" class="course-icon-link">
+              <div class="course-icon-container" aria-hidden="true">
                 <div class="course-icon">
                   <i class="fas fa-wifi"></i>
                 </div>
@@ -2910,8 +3162,8 @@
 
           <!-- Course 30 : Video Editing Course Card -->
           <div class="trending-course-item">
-            <a href="./graphic.html" class="course-icon-link" aria-label="Video Editing Course Details">
-              <div class="course-icon-container">
+            <a href="./graphic.html" class="course-icon-link">
+              <div class="course-icon-container" aria-hidden="true">
                 <div class="course-icon">
                   <i class="fas fa-film"></i>
                 </div>
@@ -2939,7 +3191,7 @@
     <div class="modes-cards">
       <div class="mode-card">
         <div class="mode-card-icon"><i class="fa-solid fa-laptop"></i></div>
-        <h3>Online Courses</h3>
+        <div class="mode-card-title">Online Courses</div>
         <p>Interactive live sessions from anywhere with hands-on practice.</p>
       </div>
 
@@ -2947,7 +3199,7 @@
         <div class="mode-card-icon">
           <i class="fa-solid fa-building-columns"></i>
         </div>
-        <h3>Offline Courses</h3>
+        <div class="mode-card-title">Offline Courses</div>
         <p>In-person classroom training with hands-on labs and expert
           mentors.</p>
       </div>
@@ -2956,7 +3208,7 @@
         <div class="mode-card-icon">
           <i class="fa-solid fa-house-laptop"></i>
         </div>
-        <h3>Remote Courses</h3>
+        <div class="mode-card-title">Remote Courses</div>
         <p>Learn from anywhere with flexible timings and trainer support.</p>
       </div>
     </div>
@@ -2978,7 +3230,7 @@
           <i class="fas fa-laptop-code feature-icon"></i>
         </div>
         <div class="feature-content">
-          <h3>Industry-Relevant Curriculum</h3>
+          <div class="feature-card-title">Industry-Relevant Curriculum</div>
           <p>
             Our IT courses in Virudhunagar are designed by industry experts to
             ensure you learn the most in-demand skills for software jobs. Stay
@@ -2991,7 +3243,7 @@
           <i class="fas fa-chalkboard-teacher feature-icon"></i>
         </div>
         <div class="feature-content">
-          <h3>Expert IT Trainers</h3>
+          <div class="feature-card-title">Expert IT Trainers</div>
           <p>
             Our developers come from advanced IT backgrounds with real-world
             expertise, bringing practical knowledge into the classroom for
@@ -3004,7 +3256,7 @@
           <i class="fas fa-briefcase feature-icon"></i>
         </div>
         <div class="feature-content">
-          <h3>Placement Assistance</h3>
+          <div class="feature-card-title">Placement Assistance</div>
           <p>
             Get complete placement training in Virudhunagar with our extensive
             network of hiring partners and IT companies. We focus on your
@@ -3017,7 +3269,7 @@
           <i class="fas fa-mobile-alt feature-icon"></i>
         </div>
         <div class="feature-content">
-          <h3>Web & Mobile Deployment</h3>
+          <div class="feature-card-title">Web & Mobile Deployment</div>
           <p>
             Learn complete software development lifecycle including web and
             mobile application deployment with hands-on projects and
@@ -3030,7 +3282,7 @@
           <i class="fas fa-user-clock feature-icon"></i>
         </div>
         <div class="feature-content">
-          <h3>Career Gap Solutions</h3>
+          <div class="feature-card-title">Career Gap Solutions</div>
           <p>
             Specialized training to help students overcome career gaps and
             confidently enter the IT job market with updated skills and
@@ -3043,7 +3295,7 @@
           <i class="fas fa-project-diagram feature-icon"></i>
         </div>
         <div class="feature-content">
-          <h3>Real-Time Projects</h3>
+          <div class="feature-card-title">Real-Time Projects</div>
           <p>
             Hands-on training with real-world projects to build industry-ready
             skills for software development careers and professional growth.
@@ -3168,7 +3420,7 @@
 
               <div class="student-info">
                 <div>
-                  <h3>Abdul Kalam S</h3>
+                  <p class="student-name">Abdul Kalam S</p>
                   <span>Android App Development</span>
                 </div>
               </div>
@@ -3199,7 +3451,7 @@
 
               <div class="student-info">
                 <div>
-                  <h3>Abraham Durairaj K</h3>
+                  <p class="student-name">Abraham Durairaj K</p>
                   <span>Python Student</span>
                 </div>
               </div>
@@ -3228,7 +3480,7 @@
               </p>
               <div class="student-info">
                 <div>
-                  <h3>Suresh</h3>
+                  <p class="student-name">Suresh</p>
                   <span>Python Development</span>
                 </div>
               </div>
@@ -3257,7 +3509,7 @@
 
               <div class="student-info">
                 <div>
-                  <h3>Keerthana</h3>
+                  <p class="student-name">Keerthana</p>
                   <span>Fullstack Development</span>
                 </div>
               </div>
@@ -3285,7 +3537,7 @@
 
               <div class="student-info">
                 <div>
-                  <h3>Keerthana P</h3>
+                  <p class="student-name">Keerthana P</p>
                   <span>Data Science Student</span>
                 </div>
               </div>
@@ -3313,7 +3565,7 @@
 
               <div class="student-info">
                 <div>
-                  <h3>Abarna S</h3>
+                  <p class="student-name">Abarna S</p>
                   <span>Web Development</span>
                 </div>
               </div>
@@ -3342,7 +3594,7 @@
 
               <div class="student-info">
                 <div>
-                  <h3>Gokul</h3>
+                  <p class="student-name">Gokul</p>
                   <span>Data Analytics</span>
                 </div>
               </div>
@@ -3369,7 +3621,7 @@
 
               <div class="student-info">
                 <div>
-                  <h3>Jaya Surya J</h3>
+                  <p class="student-name">Jaya Surya J</p>
                   <span>Java Development</span>
                 </div>
               </div>
@@ -3395,7 +3647,7 @@
 
               <div class="student-info">
                 <div>
-                  <h3>Veera Maha</h3>
+                  <p class="student-name">Veera Maha</p>
                   <span>Fullstack Development</span>
                 </div>
               </div>
@@ -3423,7 +3675,7 @@
 
               <div class="student-info">
                 <div>
-                  <h3>Vishwa Priya V</h3>
+                  <p class="student-name">Vishwa Priya V</p>
                   <span>Data Analytics</span>
                 </div>
               </div>
@@ -3452,7 +3704,7 @@
 
               <div class="student-info">
                 <div>
-                  <h3>Alima Banu</h3>
+                  <p class="student-name">Alima Banu</p>
                   <span>Fullstack Development Course</span>
                 </div>
               </div>
@@ -3478,7 +3730,7 @@
 
               <div class="student-info">
                 <div>
-                  <h3>Nivas</h3>
+                  <p class="student-name">Nivas</p>
                   <span>Frontend Development</span>
                 </div>
               </div>
@@ -3508,7 +3760,7 @@
 
               <div class="student-info">
                 <div>
-                  <h3>Selva Rani</h3>
+                  <p class="student-name">Selva Rani</p>
                   <span>Mobile App Development Workshop</span>
                 </div>
               </div>
@@ -3535,7 +3787,7 @@
 
               <div class="student-info">
                 <div>
-                  <h3>Vijaya Ragul</h3>
+                  <p class="student-name">Vijaya Ragul</p>
                   <span>Mobile Web Development Workshop</span>
                 </div>
               </div>
@@ -3564,7 +3816,7 @@
 
               <div class="student-info">
                 <div>
-                  <h3>Tamil Selvan</h3>
+                  <p class="student-name">Tamil Selvan</p>
                   <span>Basic programming (C, C++, Python)</span>
                 </div>
               </div>
@@ -3598,208 +3850,314 @@
       <!-- First Row (Left to Right) -->
       <div class="logo-slider row-1">
         <div class="logos">
+          <div class="logos-group">
           <img src="./optimized-images/img1.webp" alt="IT Company Partner 1 - Rohil NextGen Placement" loading="lazy"
-            decoding="async">
+            decoding="async" width="250" height="100">
           <img src="./optimized-images/img2.webp" alt="IT Company Partner 2 - Rohil NextGen Placement" loading="lazy"
-            decoding="async">
+            decoding="async" width="519" height="97">
           <img src="./optimized-images/img4.webp" alt="IT Company Partner 4 - Rohil NextGen Placement" loading="lazy"
-            decoding="async">
+            decoding="async" width="1200" height="1200">
           <img src="./optimized-images/img5.webp" alt="IT Company Partner 5 - Rohil NextGen Placement" loading="lazy"
-            decoding="async">
+            decoding="async" width="512" height="360">
           <img src="./optimized-images/img6.webp" alt="IT Company Partner 6 - Rohil NextGen Placement" loading="lazy"
-            decoding="async">
+            decoding="async" width="300" height="250">
           <img src="./optimized-images/img7.webp" alt="IT Company Partner 7 - Rohil NextGen Placement" loading="lazy"
-            decoding="async">
+            decoding="async" width="2914" height="854">
           <img src="./optimized-images/img8.webp" alt="IT Company Partner 8 - Rohil NextGen Placement" loading="lazy"
-            decoding="async">
+            decoding="async" width="346" height="146">
           <img src="./optimized-images/img9.webp" alt="IT Company Partner 9 - Rohil NextGen Placement" loading="lazy"
-            decoding="async">
+            decoding="async" width="345" height="146">
           <img src="./optimized-images/img10.webp" alt="IT Company Partner 10 - Rohil NextGen Placement" loading="lazy"
-            decoding="async">
+            decoding="async" width="500" height="182">
           <img src="./optimized-images/img11.webp" alt="IT Company Partner 11 - Rohil NextGen Placement" loading="lazy"
-            decoding="async">
+            decoding="async" width="465" height="125">
           <img src="./optimized-images/img12.webp" alt="IT Company Partner 12 - Rohil NextGen Placement" loading="lazy"
-            decoding="async">
+            decoding="async" width="842" height="341">
           <img src="./optimized-images/img13.webp" alt="IT Company Partner 13 - Rohil NextGen Placement" loading="lazy"
-            decoding="async">
+            decoding="async" width="3030" height="985">
           <img src="./optimized-images/img15.webp" alt="IT Company Partner 15 - Rohil NextGen Placement" loading="lazy"
-            decoding="async">
+            decoding="async" width="400" height="400">
           <img src="./optimized-images/img16.webp" alt="IT Company Partner 16 - Rohil NextGen Placement" loading="lazy"
-            decoding="async">
+            decoding="async" width="165" height="110">
           <img src="./optimized-images/img18.webp" alt="IT Company Partner 18 - Rohil NextGen Placement" loading="lazy"
-            decoding="async">
-          <img src="./optimized-images/img19.webp" alt="IT Company Partner 19 - Rohil NextGen Placement" loading="lazy"
-            decoding="async">
+            decoding="async" width="200" height="200">
+          <img src="./optimized-logos/infosys.webp" alt="Infosys - Rohil NextGen Placement Partner" loading="lazy"
+            decoding="async" width="1024" height="410">
+          </div>
         </div>
       </div>
 
       <!-- Second Row (Right to Left) -->
       <div class="logo-slider row-2 mt-2">
         <div class="logos">
+          <div class="logos-group">
           <img src="./optimized-images/img20.webp" alt="IT Company Partner 20 - Rohil NextGen Placement" loading="lazy"
-            decoding="async">
+            decoding="async" width="740" height="740">
           <img src="./optimized-images/img21.webp" alt="IT Company Partner 21 - Rohil NextGen Placement" loading="lazy"
-            decoding="async">
+            decoding="async" width="225" height="225">
           <img src="./optimized-images/img23.webp" alt="IT Company Partner 23 - Rohil NextGen Placement" loading="lazy"
-            decoding="async">
+            decoding="async" width="1638" height="833">
           <img src="./optimized-images/img24.webp" alt="IT Company Partner 24 - Rohil NextGen Placement" loading="lazy"
-            decoding="async">
-          <img src="./optimized-images/img25.webp" alt="IT Company Partner 25 - Rohil NextGen Placement" loading="lazy"
-            decoding="async">
-          <img src="./optimized-images/img26.webp" alt="IT Company Partner 26 - Rohil NextGen Placement" loading="lazy"
-            decoding="async">
+            decoding="async" width="1080" height="1080">
+          <img src="./optimized-logos/wipro.webp" alt="Wipro - Rohil NextGen Placement Partner" loading="lazy"
+            decoding="async" width="2560" height="2015">
+          <img src="./optimized-logos/zoho.webp" alt="Zoho - Rohil NextGen Placement Partner" loading="lazy"
+            decoding="async" width="736" height="736">
           <img src="./optimized-images/img27.webp" alt="IT Company Partner 27 - Rohil NextGen Placement" loading="lazy"
-            decoding="async">
+            decoding="async" width="311" height="80">
           <img src="./optimized-images/img28.webp" alt="IT Company Partner 28 - Rohil NextGen Placement" loading="lazy"
-            decoding="async">
+            decoding="async" width="600" height="400">
           <img src="./optimized-images/img29.webp" alt="IT Company Partner 29 - Rohil NextGen Placement" loading="lazy"
-            decoding="async">
+            decoding="async" width="450" height="112">
           <img src="./optimized-images/img31.webp" alt="IT Company Partner 31 - Rohil NextGen Placement" loading="lazy"
-            decoding="async">
+            decoding="async" width="368" height="137">
           <img src="./optimized-images/img32.webp" alt="IT Company Partner 32 - Rohil NextGen Placement" loading="lazy"
-            decoding="async">
+            decoding="async" width="535" height="94">
           <img src="./optimized-images/img33.webp" alt="IT Company Partner 33 - Rohil NextGen Placement" loading="lazy"
-            decoding="async">
+            decoding="async" width="1024" height="410">
           <img src="./optimized-images/img35.webp" alt="IT Company Partner 35 - Rohil NextGen Placement" loading="lazy"
-            decoding="async">
+            decoding="async" width="1024" height="563">
           <img src="./optimized-images/l1.webp" alt="IT Company Partner 36 - Rohil NextGen Placement" loading="lazy"
-            decoding="async">
+            decoding="async" width="59" height="58">
           <img src="./optimized-images/l2.webp" alt="IT Company Partner 37 - Rohil NextGen Placement" loading="lazy"
-            decoding="async">
+            decoding="async" width="103" height="50">
           <img src="./optimized-images/l3.webp" alt="IT Company Partner 38 - Rohil NextGen Placement" loading="lazy"
-            decoding="async">
+            decoding="async" width="103" height="55">
           <img src="./optimized-images/l4.webp" alt="IT Company Partner 39 - Rohil NextGen Placement" loading="lazy"
-            decoding="async">
+            decoding="async" width="134" height="55">
+          </div>
         </div>
       </div>
 
       <!-- Third Row (Left to Right) -->
       <div class="logo-slider row-3 mt-2">
         <div class="logos">
+          <div class="logos-group">
           <img src="./optimized-images/l5.webp" alt="IT Company Partner 40 - Rohil NextGen Placement" loading="lazy"
-            decoding="async">
+            decoding="async" width="134" height="59">
           <img src="./optimized-images/l6.webp" alt="IT Company Partner 41 - Rohil NextGen Placement" loading="lazy"
-            decoding="async">
+            decoding="async" width="148" height="59">
           <img src="./optimized-images/l7.webp" alt="IT Company Partner 42 - Rohil NextGen Placement" loading="lazy"
-            decoding="async">
+            decoding="async" width="198" height="59">
           <img src="./optimized-images/l8.webp" alt="IT Company Partner 43 - Rohil NextGen Placement" loading="lazy"
-            decoding="async">
+            decoding="async" width="198" height="59">
           <img src="./optimized-images/l9.webp" alt="IT Company Partner 44 - Rohil NextGen Placement" loading="lazy"
-            decoding="async">
+            decoding="async" width="198" height="59">
           <img src="./optimized-images/l10.webp" alt="IT Company Partner 45 - Rohil NextGen Placement" loading="lazy"
-            decoding="async">
+            decoding="async" width="198" height="59">
           <img src="./optimized-images/l11.webp" alt="IT Company Partner 46 - Rohil NextGen Placement" loading="lazy"
-            decoding="async">
+            decoding="async" width="74" height="60">
           <img src="./optimized-images/l12.webp" alt="IT Company Partner 47 - Rohil NextGen Placement" loading="lazy"
-            decoding="async">
+            decoding="async" width="124" height="60">
           <img src="./optimized-images/l13.webp" alt="IT Company Partner 48 - Rohil NextGen Placement" loading="lazy"
-            decoding="async">
+            decoding="async" width="124" height="66">
           <img src="./optimized-images/l14.webp" alt="IT Company Partner 49 - Rohil NextGen Placement" loading="lazy"
-            decoding="async">
+            decoding="async" width="124" height="66">
           <img src="./optimized-images/l15.webp" alt="IT Company Partner 50 - Rohil NextGen Placement" loading="lazy"
-            decoding="async">
+            decoding="async" width="124" height="66">
           <img src="./optimized-images/l16.webp" alt="IT Company Partner 51 - Rohil NextGen Placement" loading="lazy"
-            decoding="async">
+            decoding="async" width="159" height="53">
           <img src="./optimized-images/l17.webp" alt="IT Company Partner 52 - Rohil NextGen Placement" loading="lazy"
-            decoding="async">
+            decoding="async" width="70" height="66">
           <img src="./optimized-images/l18.webp" alt="IT Company Partner 53 - Rohil NextGen Placement" loading="lazy"
-            decoding="async">
+            decoding="async" width="117" height="66">
           <img src="./optimized-images/l19.webp" alt="IT Company Partner 54 - Rohil NextGen Placement" loading="lazy"
-            decoding="async">
+            decoding="async" width="70" height="66">
           <img src="./optimized-images/l20.webp" alt="IT Company Partner 55 - Rohil NextGen Placement" loading="lazy"
-            decoding="async">
+            decoding="async" width="87" height="83">
           <img src="./optimized-images/l21.webp" alt="IT Company Partner 56 - Rohil NextGen Placement" loading="lazy"
-            decoding="async">
+            decoding="async" width="82" height="83">
           <img src="./optimized-images/l22.webp" alt="IT Company Partner 57 - Rohil NextGen Placement" loading="lazy"
-            decoding="async">
+            decoding="async" width="87" height="83">
           <img src="./optimized-images/l23.webp" alt="IT Company Partner 58 - Rohil NextGen Placement" loading="lazy"
-            decoding="async">
+            decoding="async" width="87" height="83">
           <img src="./optimized-images/l24.webp" alt="IT Company Partner 59 - Rohil NextGen Placement" loading="lazy"
-            decoding="async">
+            decoding="async" width="87" height="83">
+          </div>
         </div>
       </div>
 
       <!-- Fourth Row (Right to Left) -->
-      <div class="logo-slider row-2 mt-2">
+      <div class="logo-slider row-4 mt-2">
         <div class="logos">
+          <div class="logos-group">
           <img src="./optimized-logos/adobe.webp" alt="Adobe - Rohil NextGen Placement Partner" loading="lazy"
-            decoding="async">
+            decoding="async" width="3840" height="2160">
           <img src="./optimized-logos/acl digital.webp" alt="ACL Digital - Rohil NextGen Placement Partner"
-            loading="lazy" decoding="async">
+            loading="lazy" decoding="async" width="275" height="86">
           <img src="./optimized-logos/aqua.webp" alt="Aqua - Rohil NextGen Placement Partner" loading="lazy"
-            decoding="async">
+            decoding="async" width="900" height="900">
           <img src="./optimized-logos/arm.webp" alt="ARM - Rohil NextGen Placement Partner" loading="lazy"
-            decoding="async">
+            decoding="async" width="200" height="200">
           <img src="./optimized-logos/cloustech.webp" alt="Cloustech - Rohil NextGen Placement Partner" loading="lazy"
-            decoding="async">
+            decoding="async" width="310" height="163">
           <img src="./optimized-logos/atos.webp" alt="Atos - Rohil NextGen Placement Partner" loading="lazy"
-            decoding="async">
+            decoding="async" width="300" height="168">
           <img src="./optimized-logos/banibro.webp" alt="Banibro - Rohil NextGen Placement Partner" loading="lazy"
-            decoding="async">
+            decoding="async" width="225" height="225">
           <img src="./optimized-logos/bosch.webp" alt="Bosch - Rohil NextGen Placement Partner" loading="lazy"
-            decoding="async">
+            decoding="async" width="462" height="109">
           <img src="./optimized-logos/finforz.webp" alt="Finforz - Rohil NextGen Placement Partner" loading="lazy"
-            decoding="async">
+            decoding="async" width="380" height="133">
           <img src="./optimized-logos/carelon.webp" alt="Carelon - Rohil NextGen Placement Partner" loading="lazy"
-            decoding="async">
+            decoding="async" width="168" height="148">
           <img src="./optimized-logos/chetu.webp" alt="Chetu - Rohil NextGen Placement Partner" loading="lazy"
-            decoding="async">
+            decoding="async" width="225" height="225">
           <img src="./optimized-logos/epam.webp" alt="EPAM - Rohil NextGen Placement Partner" loading="lazy"
-            decoding="async">
+            decoding="async" width="367" height="137">
           <img src="./optimized-logos/cisco.webp" alt="Cisco - Rohil NextGen Placement Partner" loading="lazy"
-            decoding="async">
+            decoding="async" width="309" height="163">
           <img src="./optimized-logos/fis.webp" alt="FIS - Rohil NextGen Placement Partner" loading="lazy"
-            decoding="async">
+            decoding="async" width="347" height="145">
           <img src="./optimized-logos/dci.webp" alt="DCI - Rohil NextGen Placement Partner" loading="lazy"
-            decoding="async">
+            decoding="async" width="225" height="225">
           <img src="./optimized-logos/dxc tech.webp" alt="DXC Technology - Rohil NextGen Placement Partner"
-            loading="lazy" decoding="async">
+            loading="lazy" decoding="async" width="600" height="600">
           <img src="./optimized-logos/acl digital.webp" alt="ACL Digital - Rohil NextGen Placement Partner"
-            loading="lazy" decoding="async">
+            loading="lazy" decoding="async" width="275" height="86">
           <img src="./optimized-logos/egrove.webp" alt="Egroove - Rohil NextGen Placement Partner" loading="lazy"
-            decoding="async">
+            decoding="async" width="200" height="200">
           <img src="./optimized-logos/elroi.webp" alt="Elroi - Rohil NextGen Placement Partner" loading="lazy"
-            decoding="async">
+            decoding="async" width="200" height="200">
           <img src="./optimized-logos/esales.webp" alt="Esales - Rohil NextGen Placement Partner" loading="lazy"
-            decoding="async">
+            decoding="async" width="200" height="200">
+          </div>
         </div>
       </div>
     </div>
 
   </div>
 
+  <!-- Gallery Preview Section -->
+  <section class="gallery-preview-section" id="gallery-preview">
+    <div class="gallery-preview-container">
+      <div class="section-title">
+        <h2>Our Highlights</h2>
+        <p>Explore the moments, experiences and memories that make learning at Rohil NextGen special.</p>
+      </div>
+
+      <div class="gallery-marquee">
+        <div class="gallery-marquee-track">
+          <div class="gallery-preview-card">
+            <img src="./optimized-images/g1.webp"
+              alt="Software Training Class at Rohil NextGen Virudhunagar - Students learning programming" loading="lazy"
+              decoding="async" width="1280" height="960"/>
+          </div>
+          <div class="gallery-preview-card">
+            <img src="./optimized-images/g2.webp"
+              alt="Web Development Training at Rohil NextGen - Hands-on coding practice" loading="lazy"
+              decoding="async" width="1280" height="720"/>
+          </div>
+          <div class="gallery-preview-card">
+            <img src="./optimized-images/g3.webp"
+              alt="Python Programming Training Rohil NextGen - Data science learning" loading="lazy" decoding="async" width="828" height="700"/>
+          </div>
+          <div class="gallery-preview-card">
+            <img src="./optimized-images/g4.webp"
+              alt="Rohil NextGen Events - Technical workshops and seminars in Virudhunagar" loading="lazy"
+              decoding="async" width="1280" height="960"/>
+          </div>
+          <div class="gallery-preview-card">
+            <img src="./optimized-images/g5.webp" alt="IT Seminar at Rohil NextGen Training Institute Virudhunagar"
+              loading="lazy" decoding="async" width="1280" height="720"/>
+          </div>
+          <div class="gallery-preview-card">
+            <img src="./optimized-images/g6.webp" alt="Placement Success at Rohil NextGen - Student receiving job offer"
+              loading="lazy" decoding="async" width="1040" height="780"/>
+          </div>
+          <div class="gallery-preview-card">
+            <img src="./optimized-images/g7.webp"
+              alt="Rohil NextGen Placement Achievements - Job offers and success stories" loading="lazy"
+              decoding="async" width="367" height="385"/>
+          </div>
+          <div class="gallery-preview-card">
+            <img src="./optimized-images/g8.webp"
+              alt="Mock Interview Session Rohil NextGen - Placement preparation training" loading="lazy"
+              decoding="async" width="1280" height="960"/>
+          </div>
+          <div class="gallery-preview-card">
+            <img src="./optimized-images/g9.webp"
+              alt="Rohil NextGen Students with Certificates - Course completion ceremony" loading="lazy"
+              decoding="async" width="1280" height="960"/>
+          </div>
+          <div class="gallery-preview-card">
+            <img src="./optimized-images/g10.webp"
+              alt="Rohil NextGen Computer Lab Infrastructure - Modern IT training facility" loading="lazy"
+              decoding="async" width="960" height="1280"/>
+          </div>
+
+          <!-- Duplicate set for seamless infinite loop -->
+          <div class="gallery-preview-card" aria-hidden="true">
+            <img src="./optimized-images/g1.webp" alt="" loading="lazy" decoding="async" width="1280" height="960"/>
+          </div>
+          <div class="gallery-preview-card" aria-hidden="true">
+            <img src="./optimized-images/g2.webp" alt="" loading="lazy" decoding="async" width="1280" height="720"/>
+          </div>
+          <div class="gallery-preview-card" aria-hidden="true">
+            <img src="./optimized-images/g3.webp" alt="" loading="lazy" decoding="async" width="828" height="700"/>
+          </div>
+          <div class="gallery-preview-card" aria-hidden="true">
+            <img src="./optimized-images/g4.webp" alt="" loading="lazy" decoding="async" width="1280" height="960"/>
+          </div>
+          <div class="gallery-preview-card" aria-hidden="true">
+            <img src="./optimized-images/g5.webp" alt="" loading="lazy" decoding="async" width="1280" height="720"/>
+          </div>
+          <div class="gallery-preview-card" aria-hidden="true">
+            <img src="./optimized-images/g6.webp" alt="" loading="lazy" decoding="async" width="1040" height="780"/>
+          </div>
+          <div class="gallery-preview-card" aria-hidden="true">
+            <img src="./optimized-images/g7.webp" alt="" loading="lazy" decoding="async" width="367" height="385"/>
+          </div>
+          <div class="gallery-preview-card" aria-hidden="true">
+            <img src="./optimized-images/g8.webp" alt="" loading="lazy" decoding="async" width="1280" height="960"/>
+          </div>
+          <div class="gallery-preview-card" aria-hidden="true">
+            <img src="./optimized-images/g9.webp" alt="" loading="lazy" decoding="async" width="1280" height="960"/>
+          </div>
+          <div class="gallery-preview-card" aria-hidden="true">
+            <img src="./optimized-images/g10.webp" alt="" loading="lazy" decoding="async" width="960" height="1280"/>
+          </div>
+        </div>
+      </div>
+
+      <div class="gallery-preview-action">
+        <a href="gallery.html" class="gallery-view-more-btn">View More</a>
+      </div>
+    </div>
+  </section>
+
   <!-- Newsletter Subscription Section -->
   <section class="newsletter-section">
     <div class="newsletter-container">
       <div class="newsletter-content">
-        <h3>Stay Updated with Rohil NextGen IT Courses</h3>
+        <p class="newsletter-heading">Stay Updated with Rohil NextGen IT Courses</p>
         <p>
           Subscribe to our newsletter for the latest software course updates,
           tech insights, and placement opportunities in Virudhunagar.
         </p>
       </div>
       <form class="newsletter-form" id="newsletterForm">
+        <label for="newsletterEmail" class="sr-only">Email address for newsletter</label>
         <input type="email" class="newsletter-input" id="newsletterEmail" placeholder="Enter your email address"
-          required aria-label="Email address for newsletter" />
-        <button type="submit" class="newsletter-btn" id="newsletterBtn" aria-label="Subscribe to newsletter">
-          <i class="fas fa-paper-plane"></i> Subscribe
+          required />
+        <button type="submit" class="newsletter-btn" id="newsletterBtn">
+          <i class="fas fa-paper-plane" aria-hidden="true"></i> Subscribe
         </button>
       </form>
       <div id="newsletterMessage" class="newsletter-message"></div>
     </div>
   </section>
+  </main>
 
   <!-- Chat Widget - LEFT SIDE -->
-  <div class="chat-widget">
+  <aside class="chat-widget" aria-label="Course assistant chat">
     <div class="chat-container" id="chatContainer">
       <div class="chat-header">
         <div>
-         <img src="./optimized-images/rohil_nextgen-removebg-preview.webp"
-     alt="Rohil NextGen Chatbot - IT Course Information Assistant"
-     class="chatbot-image"
-     loading="lazy"
-     decoding="async">
-          <h3>Course Information</h3>
+          <img src="./optimized-images/rohil_nextgen-removebg-preview.webp"
+            alt="Rohil NextGen Chatbot - IT Course Information Assistant" class="chatbot-image" loading="lazy"
+            decoding="async" width="225" height="225">
+          <div class="chat-title">Course Information</div>
           <div class="chat-status">
             <div class="status-indicator"></div>
             <span>Online</span>
@@ -3809,7 +4167,7 @@
           <i class="fas fa-times"></i>
         </button>
       </div>
-      <div class="chat-messages" id="chatMessages">
+      <div class="chat-messages" id="chatMessages" role="log" aria-live="polite" aria-label="Chat messages" tabindex="0">
         <div class="message bot">
           <div class="message-content">
             Welcome to Rohil NextGen Software Training Institute! I'm here to
@@ -3964,120 +4322,36 @@
         </div>
       </div>
       <div class="chat-input-container">
-        <input type="text" class="chat-input" id="chatInput" placeholder="Ask about IT courses in Virudhunagar..."
-          aria-label="Type your question about IT courses" />
-        <button class="send-button" id="sendButton" aria-label="Send message">
-          <i class="fas fa-paper-plane"></i>
+        <label for="chatInput" class="sr-only">Ask about IT courses in Virudhunagar</label>
+        <input type="text" class="chat-input" id="chatInput" placeholder="Ask about IT courses in Virudhunagar..." />
+        <button type="button" class="send-button" id="sendButton" aria-label="Send message">
+          <i class="fas fa-paper-plane" aria-hidden="true"></i>
         </button>
       </div>
     </div>
-    <div class="chat-toggle" id="chatToggle" aria-label="Open chat">
-      <i class="fas fa-comments"></i>
-    </div>
-  </div>
+    <button type="button" class="chat-toggle" id="chatToggle" aria-label="Open course chat" aria-expanded="false" aria-controls="chatContainer">
+      <i class="fas fa-comments" aria-hidden="true"></i>
+    </button>
+  </aside>
 
   <!-- Footer -->
-  <footer class="tech-footer">
-    <div class="footer-content">
-      <div class="footer-column">
-        <h3>About Rohil NextGen Software Training Institute</h3>
-        <p>
-          We are a premier technology education platform in Virudhunagar
-          offering cutting-edge courses in software development, data science,
-          cybersecurity, and IT training with placement support. Get the best
-          software training in Virudhunagar with industry experts.
-        </p>
-        <div class="social-links">
-          <a href="https://www.facebook.com/p/Rohilacademy-61574571321905/" aria-label="Facebook"><i
-              class="fab fa-facebook-f"></i></a>
-          <a href="https://www.instagram.com/rohil_nextgen/" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-          <a href="https://www.youtube.com/@rohiltechdigitalteam" aria-label="YouTube"><i
-              class="fab fa-youtube"></i></a>
-          <!-- LinkedIn -->
-          <a href="https://www.linkedin.com/in/sofia-deepanraj-37740a3b3/" aria-label="LinkedIn" target="_blank">
-            <i class="fab fa-linkedin-in"></i>
-          </a>
-
-          <!-- Twitter / X -->
-          <a href="https://x.com/RNextgen86200" aria-label="Twitter" target="_blank">
-            <i class="fab fa-x-twitter"></i>
-          </a>
-        </div>
-      </div>
-
-      <div class="footer-column">
-        <h3>Quick Links</h3>
-        <ul class="footer-links">
-          <li>
-            <a href="index.html"><i class="fas fa-chevron-right"></i> Home</a>
-          </li>
-          <li>
-            <a href="classic.html"><i class="fas fa-chevron-right"></i> IT
-              Courses</a>
-          </li>
-          <li>
-            <a href="browsecourse.html"><i class="fas fa-chevron-right"></i>
-              Browse Courses</a>
-          </li>
-          <li>
-            <a href="companies.html"><i class="fas fa-chevron-right"></i>
-              Tied-up Companies</a>
-          </li>
-          <li>
-            <a href="placement-success.html"><i class="fas fa-chevron-right"></i> Placements</a>
-          </li>
-          <li>
-            <a href="contact.html"><i class="fas fa-chevron-right"></i>
-              Contact</a>
-          </li>
-        </ul>
-      </div>
-
-      <div class="footer-column">
-        <h3>Contact Rohil NextGen</h3>
-        <ul class="footer-links">
-          <li>
-            <a href="#"><i class="fas fa-map-marker-alt"></i>Rohil NextGen,
-              Virudhunagar, Tamil Nadu</a>
-          </li>
-          <li>
-            <a href="tel:+919751867879"><i class="fas fa-phone"></i>+91 97518
-              67879</a>
-          </li>
-          <li>
-            <a href="mailto:admin@rohiltechnologies.com"><i class="fas fa-envelope"></i> admin@rohiltechnologies.com</a>
-          </li>
-          <li>
-            <a href="#"><i class="fas fa-clock"></i>Mon - Sat: 9:00 AM - 7:00
-              PM</a>
-          </li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="footer-bottom">
-      <div class="copyright">
-        <p>
-          &copy; 2026 Rohil NextGen - Software Training Institute in
-          Virudhunagar. All Rights Reserved.
-        </p>
-      </div>
-      <div class="footer-bottom-links">
-        <p>Designed By Rohil Technologies</p>
-      </div>
-    </div>
-  </footer>
+  <div id="rn-footer"></div>
+  <script>RohilComponents.mountFooter();</script>
 
   <!-- Back to Top Button - FIXED -->
-  <div class="back-to-top" id="backToTop" aria-label="Back to top">
-    <i class="fas fa-arrow-up"></i>
-  </div>
+  <aside aria-label="Page utilities">
+    <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top">
+      <i class="fas fa-arrow-up" aria-hidden="true"></i>
+    </button>
+  </aside>
 
   <script>
-    // Initialize EmailJS with your public key
-    (function () {
-      emailjs.init("zImWs-QBwGe-B-JT3");
-    })();
+    // Initialize EmailJS safely after deferred SDK loads
+    document.addEventListener("DOMContentLoaded", function () {
+      if (window.emailjs) {
+        emailjs.init("zImWs-QBwGe-B-JT3");
+      }
+    });
 
     // Dropdown Menu Functionality
     document.addEventListener("DOMContentLoaded", function () {
@@ -4249,13 +4523,15 @@
 
     // Toggle chat visibility
     chatToggle.addEventListener("click", function () {
-      chatContainer.style.display =
-        chatContainer.style.display === "flex" ? "none" : "flex";
+      const isOpen = chatContainer.style.display === "flex";
+      chatContainer.style.display = isOpen ? "none" : "flex";
+      chatToggle.setAttribute("aria-expanded", String(!isOpen));
     });
 
     // Close chat
     chatClose.addEventListener("click", function () {
       chatContainer.style.display = "none";
+      chatToggle.setAttribute("aria-expanded", "false");
     });
 
     // Course item click handlers
@@ -4551,6 +4827,7 @@
         !chatToggle.contains(e.target)
       ) {
         chatContainer.style.display = "none";
+        chatToggle.setAttribute("aria-expanded", "false");
       }
     });
 
@@ -4615,12 +4892,24 @@
           );
       });
 
-    // Carousel Functionality
+    // Carousel Functionality (defer secondary slides until after initial load / on interaction)
     const carouselItems = document.querySelectorAll(".carousel-item");
     const carouselDots = document.querySelectorAll(".carousel-dot");
     let currentIndex = 0;
+    let carouselInterval = null;
+
+    function ensureSlideLoaded(item) {
+      if (!item || item.dataset.bgLoaded === "true") return;
+      const bg = item.getAttribute("data-bg");
+      if (bg) {
+        item.style.backgroundImage = `url('${bg}')`;
+        item.dataset.bgLoaded = "true";
+      }
+    }
 
     function showSlide(index) {
+      ensureSlideLoaded(carouselItems[index]);
+
       // Hide all slides
       carouselItems.forEach((item) => item.classList.remove("active"));
       carouselDots.forEach((dot) => dot.classList.remove("active"));
@@ -4631,6 +4920,14 @@
       currentIndex = index;
     }
 
+    function startCarouselAutoplay() {
+      if (carouselInterval) clearInterval(carouselInterval);
+      carouselInterval = setInterval(() => {
+        const nextIndex = (currentIndex + 1) % carouselItems.length;
+        showSlide(nextIndex);
+      }, 3000);
+    }
+
     // Add click event to dots
     carouselDots.forEach((dot, index) => {
       dot.addEventListener("click", () => {
@@ -4638,23 +4935,19 @@
       });
     });
 
-    // Auto slide change
-    let carouselInterval = setInterval(() => {
-      let nextIndex = (currentIndex + 1) % carouselItems.length;
-      showSlide(nextIndex);
-    }, 2000);
+    // Delay autoplay until page load completes so slide 2+ never compete with LCP
+    window.addEventListener("load", () => {
+      startCarouselAutoplay();
+    });
 
     // Pause carousel on hover
     carouselItems.forEach((item) => {
       item.addEventListener("mouseenter", () => {
-        clearInterval(carouselInterval);
+        if (carouselInterval) clearInterval(carouselInterval);
       });
 
       item.addEventListener("mouseleave", () => {
-        carouselInterval = setInterval(() => {
-          let nextIndex = (currentIndex + 1) % carouselItems.length;
-          showSlide(nextIndex);
-        }, 2000);
+        startCarouselAutoplay();
       });
     });
 
@@ -4918,10 +5211,7 @@
       }
     })();
   </script>
-  <script src="./script.js"></script>
-  <script src="./common.js"></script>
-  <script src="./script.js"></script>
-  <script src="./common.js"></script>
+  <script src="./common.js" defer></script>
 
   <!-- Logo fixer: fail aana cards-ku mattum -->
   <script>
@@ -5001,141 +5291,274 @@
     });
   </script>
 
-<script>
-(function () {
-  var starters = {
-    "Python": 'def welcome(name, course):\n    return f"Hii {name}! Welcome to {course}"\n\nstudents = ["Arun", "Priya"]\nfor s in students:\n    print(welcome(s, "Python"))\n',
-    "Java": 'public class Main {\n    public static void main(String[] args) {\n        String[] students = {"Arun", "Priya"};\n        for (String s : students) {\n            System.out.println("Hii " + s + "! Welcome to Java");\n        }\n    }\n}\n',
-    "JavaScript": 'const students = ["Arun", "Priya"];\n\nstudents.forEach((s) => {\n  console.log(`Hii ${s}! Welcome to Web Development`);\n});\n',
-    "Flutter": 'class WelcomeCard extends StatelessWidget {\n  const WelcomeCard({super.key});\n\n  @override\n  Widget build(BuildContext context) {\n    return const Card(\n      child: ListTile(\n        title: Text("Hii!"),\n        subtitle: Text("Welcome to Flutter"),\n      ),\n    );\n  }\n}\n'
-  };
+  <script>
+    (function () {
+      var starters = {
+        "Python": 'def welcome(name, course):\n    return f"Hii {name}! Welcome to {course}"\n\nstudents = ["Arun", "Priya"]\nfor s in students:\n    print(welcome(s, "Python"))\n',
+        "Java": 'public class Main {\n    public static void main(String[] args) {\n        String[] students = {"Arun", "Priya"};\n        for (String s : students) {\n            System.out.println("Hii " + s + "! Welcome to Java");\n        }\n    }\n}\n',
+        "JavaScript": 'const students = ["Arun", "Priya"];\n\nstudents.forEach((s) => {\n  console.log(`Hii ${s}! Welcome to Web Development`);\n});\n',
+        "Flutter": 'class WelcomeCard extends StatelessWidget {\n  const WelcomeCard({super.key});\n\n  @override\n  Widget build(BuildContext context) {\n    return const Card(\n      child: ListTile(\n        title: Text("Hii!"),\n        subtitle: Text("Welcome to Flutter"),\n      ),\n    );\n  }\n}\n'
+      };
 
-  var saved = {};
-  var current = "Python";
-  var tabsEl  = document.querySelector(".rn-snip .rn-tabs");
-  var editor  = document.getElementById("rnEditor");
-  var outEl   = document.getElementById("rnOut");
-  var runBtn  = document.getElementById("rnRun");
-  var copyBtn = document.querySelector(".rn-snip .rn-copy");
+      var saved = {};
+      var current = "Python";
+      var tabsEl = document.querySelector(".rn-snip .rn-tabs");
+      var editor = document.getElementById("rnEditor");
+      var outEl = document.getElementById("rnOut");
+      var runBtn = document.getElementById("rnRun");
+      var copyBtn = document.querySelector(".rn-snip .rn-copy");
 
-  function setOut(text, isErr) {
-    outEl.textContent = text;
-    outEl.classList.toggle("err", !!isErr);
-  }
-
-  function show(lang) {
-    saved[current] = editor.value;
-    current = lang;
-    editor.value = saved[lang] !== undefined ? saved[lang] : starters[lang];
-    setOut("Click ▶ Run to see the output");
-    tabsEl.querySelectorAll(".rn-tab").forEach(function (t) {
-      t.setAttribute("aria-selected", t.dataset.lang === lang);
-    });
-  }
-
-  Object.keys(starters).forEach(function (lang) {
-    var b = document.createElement("button");
-    b.className = "rn-tab"; b.type = "button";
-    b.setAttribute("role", "tab"); b.dataset.lang = lang;
-    b.textContent = lang;
-    b.addEventListener("click", function () { show(lang); });
-    tabsEl.appendChild(b);
-  });
-
-  editor.addEventListener("keydown", function (e) {
-    if (e.key === "Tab") {
-      e.preventDefault();
-      var s = editor.selectionStart, en = editor.selectionEnd;
-      editor.value = editor.value.slice(0, s) + "    " + editor.value.slice(en);
-      editor.selectionStart = editor.selectionEnd = s + 4;
-    }
-    if ((e.ctrlKey || e.metaKey) && e.key === "Enter") { e.preventDefault(); run(); }
-  });
-
-  function runJS(code) {
-    var lines = [];
-    var fake = {
-      log: function () {
-        lines.push(Array.prototype.map.call(arguments, function (a) {
-          return typeof a === "object" ? JSON.stringify(a) : String(a);
-        }).join(" "));
+      function setOut(text, isErr) {
+        outEl.textContent = text;
+        outEl.classList.toggle("err", !!isErr);
       }
-    };
-    fake.error = fake.warn = fake.info = fake.log;
-    try { new Function("console", code)(fake); setOut(lines.join("\n") || "(no output)"); }
-    catch (err) { setOut(lines.join("\n") + (lines.length ? "\n" : "") + err, true); }
-  }
 
-  var pyReady = null;
-  function loadPy() {
-    if (pyReady) return pyReady;
-    pyReady = new Promise(function (resolve, reject) {
-      var s = document.createElement("script");
-      s.src = "https://cdn.jsdelivr.net/pyodide/v0.26.4/full/pyodide.js";
-      s.onload = function () { loadPyodide().then(resolve, reject); };
-      s.onerror = reject;
-      document.head.appendChild(s);
-    });
-    return pyReady;
-  }
-  async function runPy(code) {
-    setOut("Loading Python... (the first run takes a few seconds)");
-    var py = await loadPy();
-    var out = [];
-    py.setStdout({ batched: function (t) { out.push(t); } });
-    py.setStderr({ batched: function (t) { out.push(t); } });
-    try {
-      await py.runPythonAsync(code);
-      setOut(out.join("\n") || "(no output)");
-    } catch (err) {
-      setOut(out.join("\n") + "\n" + String(err.message || err).split("\n").slice(-4).join("\n"), true);
-    }
-  }
+      function show(lang) {
+        saved[current] = editor.value;
+        current = lang;
+        editor.value = saved[lang] !== undefined ? saved[lang] : starters[lang];
+        setOut("Click ▶ Run to see the output");
+        tabsEl.querySelectorAll(".rn-tab").forEach(function (t) {
+          t.setAttribute("aria-selected", t.dataset.lang === lang);
+        });
+      }
 
-  async function runJava(code) {
-    setOut("Compiling and running...");
-    var res = await fetch("https://ce.judge0.com/submissions?base64_encoded=false&wait=true", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ source_code: code, language_id: 62 })
-    });
-    var d = await res.json();
-    if (d.compile_output) setOut(d.compile_output, true);
-    else if (d.stderr)    setOut((d.stdout || "") + d.stderr, true);
-    else                  setOut(d.stdout || "(no output)");
-  }
+      Object.keys(starters).forEach(function (lang) {
+        var b = document.createElement("button");
+        b.className = "rn-tab"; b.type = "button";
+        b.setAttribute("role", "tab"); b.dataset.lang = lang;
+        b.textContent = lang;
+        b.addEventListener("click", function () { show(lang); });
+        tabsEl.appendChild(b);
+      });
 
-  async function run() {
-    runBtn.disabled = true;
-    var code = editor.value;
-    try {
-      if (current === "JavaScript") runJS(code);
-      else if (current === "Python") await runPy(code);
-      else if (current === "Java") await runJava(code);
-      else setOut("Flutter UI cannot run in the browser.\nThis is a sample only. You will build real Flutter apps in class!");
-    } catch (err) {
-      setOut("Error: " + (err.message || err), true);
-    }
-    runBtn.disabled = false;
-  }
-  runBtn.addEventListener("click", run);
+      editor.addEventListener("keydown", function (e) {
+        if (e.key === "Tab") {
+          e.preventDefault();
+          var s = editor.selectionStart, en = editor.selectionEnd;
+          editor.value = editor.value.slice(0, s) + "    " + editor.value.slice(en);
+          editor.selectionStart = editor.selectionEnd = s + 4;
+        }
+        if ((e.ctrlKey || e.metaKey) && e.key === "Enter") { e.preventDefault(); run(); }
+      });
 
-  copyBtn.addEventListener("click", function () {
-    if (!navigator.clipboard) return;
-    navigator.clipboard.writeText(editor.value).then(function () {
-      copyBtn.textContent = "Copied";
-      setTimeout(function () { copyBtn.textContent = "Copy"; }, 1500);
-    });
-  });
+      function runJS(code) {
+        var lines = [];
+        var fake = {
+          log: function () {
+            lines.push(Array.prototype.map.call(arguments, function (a) {
+              return typeof a === "object" ? JSON.stringify(a) : String(a);
+            }).join(" "));
+          }
+        };
+        fake.error = fake.warn = fake.info = fake.log;
+        try { new Function("console", code)(fake); setOut(lines.join("\n") || "(no output)"); }
+        catch (err) { setOut(lines.join("\n") + (lines.length ? "\n" : "") + err, true); }
+      }
 
-  editor.value = starters[current];
-  show(current);
-})();
-</script>
+      var pyReady = null;
+      function loadPy() {
+        if (pyReady) return pyReady;
+        pyReady = new Promise(function (resolve, reject) {
+          var s = document.createElement("script");
+          s.src = "https://cdn.jsdelivr.net/pyodide/v0.26.4/full/pyodide.js";
+          s.onload = function () { loadPyodide().then(resolve, reject); };
+          s.onerror = reject;
+          document.head.appendChild(s);
+        });
+        return pyReady;
+      }
+      async function runPy(code) {
+        setOut("Loading Python... (the first run takes a few seconds)");
+        var py = await loadPy();
+        var out = [];
+        py.setStdout({ batched: function (t) { out.push(t); } });
+        py.setStderr({ batched: function (t) { out.push(t); } });
+        try {
+          await py.runPythonAsync(code);
+          setOut(out.join("\n") || "(no output)");
+        } catch (err) {
+          setOut(out.join("\n") + "\n" + String(err.message || err).split("\n").slice(-4).join("\n"), true);
+        }
+      }
 
-  <script src="/image-optimizer.js" defer></script>
+      async function runJava(code) {
+        setOut("Compiling and running...");
+        var res = await fetch("https://ce.judge0.com/submissions?base64_encoded=false&wait=true", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ source_code: code, language_id: 62 })
+        });
+        var d = await res.json();
+        if (d.compile_output) setOut(d.compile_output, true);
+        else if (d.stderr) setOut((d.stdout || "") + d.stderr, true);
+        else setOut(d.stdout || "(no output)");
+      }
 
-</body>
+      async function run() {
+        runBtn.disabled = true;
+        var code = editor.value;
+        try {
+          if (current === "JavaScript") runJS(code);
+          else if (current === "Python") await runPy(code);
+          else if (current === "Java") await runJava(code);
+          else setOut("Flutter UI cannot run in the browser.\nThis is a sample only. You will build real Flutter apps in class!");
+        } catch (err) {
+          setOut("Error: " + (err.message || err), true);
+        }
+        runBtn.disabled = false;
+      }
+      runBtn.addEventListener("click", run);
+
+      copyBtn.addEventListener("click", function () {
+        if (!navigator.clipboard) return;
+        navigator.clipboard.writeText(editor.value).then(function () {
+          copyBtn.textContent = "Copied";
+          setTimeout(function () { copyBtn.textContent = "Copy"; }, 1500);
+        });
+      });
+
+      editor.value = starters[current];
+      show(current);
+    })();
+  </script>
+
+  <script>
+    (function () {
+      var prefersReducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+      function waitForRowImages(group) {
+        var imgs = Array.prototype.slice.call(group.querySelectorAll("img"));
+        return Promise.all(imgs.map(function (img) {
+          img.loading = "eager";
+          var loadPromise = (img.complete && img.naturalWidth > 0)
+            ? Promise.resolve()
+            : new Promise(function (resolve) {
+                var done = function () { resolve(); };
+                img.addEventListener("load", done, { once: true });
+                img.addEventListener("error", done, { once: true });
+                setTimeout(done, 4000);
+              });
+          return loadPromise.then(function () {
+            if (typeof img.decode === "function") {
+              return img.decode().catch(function () {});
+            }
+          });
+        }));
+      }
+
+      function syncTrackShift(track, group) {
+        var width = group.getBoundingClientRect().width;
+        if (width > 0) {
+          track.style.setProperty("--marquee-shift", "-" + width.toFixed(3) + "px");
+        }
+      }
+
+      function initPartnerLogoMarquees() {
+        var tracks = Array.prototype.slice.call(document.querySelectorAll(".partnership-section .logos"));
+        if (!tracks.length) return;
+
+        tracks.forEach(function (track) {
+          var primaryGroup = track.querySelector(".logos-group");
+          if (!primaryGroup) return;
+
+          waitForRowImages(primaryGroup).then(function () {
+            if (prefersReducedMotion) return;
+
+            if (!track.querySelector('.logos-group[aria-hidden="true"]')) {
+              var cloneGroup = primaryGroup.cloneNode(true);
+              cloneGroup.setAttribute("aria-hidden", "true");
+              Array.prototype.forEach.call(cloneGroup.querySelectorAll("img"), function (img) {
+                img.setAttribute("alt", "");
+                img.loading = "eager";
+              });
+              track.appendChild(cloneGroup);
+            }
+
+            syncTrackShift(track, primaryGroup);
+            track.classList.add("is-ready");
+
+            if (typeof ResizeObserver === "function") {
+              var ro = new ResizeObserver(function () {
+                syncTrackShift(track, primaryGroup);
+              });
+              ro.observe(primaryGroup);
+            } else {
+              window.addEventListener("resize", function () {
+                syncTrackShift(track, primaryGroup);
+              });
+            }
+          });
+        });
+      }
+
+      window.addEventListener("load", function () {
+        setTimeout(initPartnerLogoMarquees, 50);
+      });
+    })();
+  </script>
+
+  <!-- Deferred Third-Party Analytics & Tracking Loader -->
+  <script>
+    (function () {
+      var gtmInjected = false;
+      var fbInjected = false;
+
+      function appendScriptOnce(id, src) {
+        if (document.getElementById(id) || document.querySelector('script[src="' + src + '"]')) {
+          return;
+        }
+        var script = document.createElement("script");
+        script.id = id;
+        script.async = true;
+        script.src = src;
+        document.head.appendChild(script);
+      }
+
+      function scheduleIdle(fn, fallbackMs) {
+        if ("requestIdleCallback" in window) {
+          requestIdleCallback(fn, { timeout: fallbackMs });
+        } else {
+          setTimeout(fn, fallbackMs);
+        }
+      }
+
+      function loadThirdPartyTracking() {
+        if (!gtmInjected) {
+          gtmInjected = true;
+          appendScriptOnce("rn-gtm-script", "https://www.googletagmanager.com/gtm.js?id=GTM-KJV3FQS2");
+        }
+        if (!fbInjected) {
+          fbInjected = true;
+          // Yield to next idle frame so Meta Pixel does not contend with GTM main-thread evaluation
+          scheduleIdle(function () {
+            appendScriptOnce("rn-fbq-script", "https://connect.facebook.net/en_US/fbevents.js");
+          }, 300);
+        }
+      }
+
+      if (document.readyState === "complete") {
+        setTimeout(function () {
+          scheduleIdle(loadThirdPartyTracking, 2000);
+        }, 200);
+      } else {
+        window.addEventListener("load", function () {
+          setTimeout(function () {
+            scheduleIdle(loadThirdPartyTracking, 2000);
+          }, 200);
+        }, { once: true });
+      }
+
+      ["pointerdown", "touchstart", "keydown", "visibilitychange"].forEach(function (evtName) {
+        window.addEventListener(evtName, function () {
+          if (document.readyState === "complete") {
+            loadThirdPartyTracking();
+          }
+        }, { once: true, passive: true });
+      });
+    })();
+  </script>
+
 </body>
 
 </html>
