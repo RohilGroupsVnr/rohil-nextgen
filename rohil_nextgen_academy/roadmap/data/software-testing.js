@@ -8,7 +8,7 @@
     "subtitle": "Master Manual QA, Bug Lifecycle, SQL Validation, Selenium & Playwright Automation, API Testing, and CI/CD.",
     "heroIcon": "fa-solid fa-check-double",
     "bannerImage": "banner images/software testing fundamentals.png",
-    "bannerAlt": "Software Testing Roadmap banner illustrating automated QA testing, bug tracking, and verification metrics",
+    "bannerAlt": "Software Testing Roadmap banner showing QA automation, bug tracking, and test analytics",
     "bannerPosition": "center center",
     "highlights": [
       {
